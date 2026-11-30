@@ -55777,16 +55777,16 @@
     ],
     "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2022-03/ab196166-a590-473d-b98e-3404a5f0f8b4%252FROMERO_ANTHONY_R.png?itok=zEXid5_W",
     "stats": {
-      "slpm": "0.00",
-      "strAcc": "0%",
-      "sapm": "0.00",
-      "strDef": "0%",
-      "tdAvg": "0.00",
-      "tdAcc": "0%",
+      "slpm": "2.62",
+      "strAcc": "35%",
+      "sapm": "6.85",
+      "strDef": "54%",
+      "tdAvg": "3.02",
+      "tdAcc": "100%",
       "tdDef": "0%",
       "subAvg": "0.0"
     },
-    "statsSyncedAt": "2026-10-01T16:02:52.592Z"
+    "statsSyncedAt": "2026-11-30T22:01:15.991Z"
   },
   {
     "id": "aleksandre-topuria",
@@ -58416,7 +58416,18 @@
         "time": "0:14"
       }
     ],
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/MILLER_TRENT_L_08-26.png?itok=5wieQtRA"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/MILLER_TRENT_L_08-26.png?itok=5wieQtRA",
+    "stats": {
+      "slpm": "2.13",
+      "strAcc": "32%",
+      "sapm": "5.94",
+      "strDef": "47%",
+      "tdAvg": "3.36",
+      "tdAcc": "50%",
+      "tdDef": "0%",
+      "subAvg": "1.7"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:01.990Z"
   },
   {
     "id": "smilla-sundell",
@@ -58452,16 +58463,49 @@
         "time": "4:54"
       }
     ],
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-10/SUNDELL_SMILLA_L_10-13.png?itok=Gmp39_jz"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-10/SUNDELL_SMILLA_L_10-13.png?itok=Gmp39_jz",
+    "stats": {
+      "slpm": "7.07",
+      "strAcc": "29%",
+      "sapm": "5.67",
+      "strDef": "55%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "0%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:04.254Z"
   },
   {
     "id": "ezra-elliott",
-    "name": "Ezra Elliott"
+    "name": "Ezra Elliott",
+    "stats": {
+      "slpm": "0.40",
+      "strAcc": "54%",
+      "sapm": "0.47",
+      "strDef": "65%",
+      "tdAvg": "12.00",
+      "tdAcc": "66%",
+      "tdDef": "100%",
+      "subAvg": "3.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:07.252Z"
   },
   {
     "id": "ramon-taveras",
     "name": "Ramon Taveras",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-01/TAVERAS_RAMON_L_01-20.png?itok=GHrQbw6B"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-01/TAVERAS_RAMON_L_01-20.png?itok=GHrQbw6B",
+    "stats": {
+      "slpm": "4.07",
+      "strAcc": "43%",
+      "sapm": "6.45",
+      "strDef": "54%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "72%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:09.991Z"
   },
   {
     "id": "roman-puga",
@@ -58471,6 +58515,17 @@
   {
     "id": "christopher-alvidrez",
     "name": "Christopher Alvidrez",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-10/ALVIDREZ_CHRISTOPHER_R_09-30.png?itok=z9x2nDHm"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-10/ALVIDREZ_CHRISTOPHER_R_09-30.png?itok=z9x2nDHm",
+    "stats": {
+      "slpm": "6.97",
+      "strAcc": "62%",
+      "sapm": "2.11",
+      "strDef": "50%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "100%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:13.597Z"
   }
 ]
