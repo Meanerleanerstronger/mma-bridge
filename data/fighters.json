@@ -43425,50 +43425,90 @@
     "id": "neil-magny",
     "name": "Neil Magny",
     "record": {
-      "wins": 32,
-      "losses": 15,
+      "wins": 31,
+      "losses": 14,
       "draws": 0
     },
     "last5": [
       {
-        "opponent": "Ramiz Brahimaj",
-        "result": "W",
-        "method": "KO/TKO",
-        "event": "UFC 330",
-        "round": 2,
-        "time": "3:20"
-      },
-      {
         "opponent": "Yaroslav Amosov",
         "result": "L",
-        "method": "Submission",
-        "event": "UFC Fight Night: Dec. 13, 2025",
+        "method": "Submission (anaconda choke)",
+        "event": "UFC on ESPN: Royval vs. Kape",
         "round": 1,
         "time": "3:14"
       },
       {
-        "opponent": "Jake Matthews",
+        "opponent": "Jake Matthews (fighter)",
         "result": "W",
-        "method": "Submission",
-        "event": "UFC Fight Night: Sep. 27, 2025",
+        "method": "Submission (brabo choke)",
+        "event": "UFC Fight Night: Ulberg vs. Reyes",
         "round": 3,
         "time": "3:08"
       },
       {
         "opponent": "Elizeu Zaleski dos Santos",
         "result": "W",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Aug. 2, 2025",
+        "method": "TKO (punches)",
+        "event": "UFC on ESPN: Taira vs. Park",
         "round": 2,
         "time": "4:39"
       },
       {
         "opponent": "Carlos Prates",
         "result": "L",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Nov. 9, 2024",
+        "method": "KO (punch)",
+        "event": "UFC Fight Night: Magny vs. Prates",
         "round": 1,
         "time": "4:50"
+      },
+      {
+        "opponent": "Michael Morales (fighter)",
+        "result": "L",
+        "method": "TKO (punches)",
+        "event": "UFC on ESPN: Cannonier vs. Borralho",
+        "round": 1,
+        "time": "4:39"
+      },
+      {
+        "opponent": "Mike Malott",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC 297",
+        "round": 3,
+        "time": "4:45"
+      },
+      {
+        "opponent": "Ian Machado Garry",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 292",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Philip Rowe",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC on ABC: Emmett vs. Topuria",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Gilbert Burns",
+        "result": "L",
+        "method": "Submission (arm-triangle choke)",
+        "event": "UFC 283",
+        "round": 1,
+        "time": "4:15"
+      },
+      {
+        "opponent": "Daniel Rodriguez (fighter)",
+        "result": "W",
+        "method": "Submission (brabo choke)",
+        "event": "UFC Fight Night: Rodriguez vs. Lemos",
+        "round": 3,
+        "time": "3:33"
       }
     ],
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-12/MAGNY_NEIL_L_12-13.png",
@@ -58285,5 +58325,131 @@
       "losses": 1,
       "draws": 0
     }
+  },
+  {
+    "id": "trent-miller",
+    "name": "Trent Miller",
+    "record": {
+      "wins": 39,
+      "losses": 20,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Terrance McKinney",
+        "result": "L",
+        "method": "TKO (punches)",
+        "event": "UFC 334",
+        "round": 1,
+        "time": "1:53"
+      },
+      {
+        "opponent": "Jared Gordon",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC 328",
+        "round": 1,
+        "time": "3:29"
+      },
+      {
+        "opponent": "Chase Hooper",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 314",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Damon Jackson",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC 309",
+        "round": 1,
+        "time": "2:44"
+      },
+      {
+        "opponent": "King Green",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 300",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Gabriel Benítez",
+        "result": "W",
+        "method": "Submission (face crank)",
+        "event": "UFC Fight Night: Ankalaev vs. Walker 2",
+        "round": 3,
+        "time": "3:25"
+      },
+      {
+        "opponent": "Alexander Hernandez",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Andrade vs. Blanchfield",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Donald Cerrone",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC 276",
+        "round": 2,
+        "time": "1:32"
+      },
+      {
+        "opponent": "Nikolas Motta",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Walker vs. Hill",
+        "round": 2,
+        "time": "1:58"
+      },
+      {
+        "opponent": "Erick Gonzalez",
+        "result": "W",
+        "method": "KO (punch)",
+        "event": "UFC Fight Night: Ladd vs. Dumont",
+        "round": 2,
+        "time": "0:14"
+      }
+    ]
+  },
+  {
+    "id": "smilla-sundell",
+    "name": "Smilla Sundell",
+    "record": {
+      "wins": 3,
+      "losses": 0,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Aline Pereira",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "Dana White's Contender Series season 10#Week 10 – October 13",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Maya Stewart",
+        "result": "W",
+        "method": "TKO (punches and knees)",
+        "event": "Tuff-N-Uff 154",
+        "round": 2,
+        "time": "1:28"
+      },
+      {
+        "opponent": "Miranda Barber",
+        "result": "W",
+        "method": "TKO (knees and elbows)",
+        "event": "Tuff-N-Uff 151",
+        "round": 1,
+        "time": "4:54"
+      }
+    ]
   }
 ]
