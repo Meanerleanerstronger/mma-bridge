@@ -43197,89 +43197,89 @@
     "name": "John Garza",
     "record": {
       "wins": 24,
-      "losses": 19,
-      "draws": 0
+      "losses": 4,
+      "draws": 1
     },
     "last5": [
       {
-        "opponent": "Daniel Zellhuber",
+        "opponent": "Adriano Moraes (fighter)",
         "result": "W",
-        "method": "Decision (unanimous)",
-        "event": "UFC 318",
-        "round": 3,
-        "time": "5:00"
+        "method": "KO (flying knee)",
+        "event": "ONE on Prime Video 1",
+        "round": 4,
+        "time": "3:50"
       },
       {
-        "opponent": "Ottman Azaitar",
-        "result": "W",
-        "method": "KO (punch)",
-        "event": "UFC on ESPN: Covington vs. Buckley",
-        "round": 2,
-        "time": "2:03"
-      },
-      {
-        "opponent": "Darrius Flowers",
-        "result": "W",
-        "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Hermansson vs. Pyfer",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "opponent": "Carlos Diego Ferreira",
+        "opponent": "Adriano Moraes (fighter)",
         "result": "L",
-        "method": "KO (punch)",
-        "event": "UFC Fight Night: Dern vs. Hill",
+        "method": "KO (knee)",
+        "event": "2021 in ONE Championship#ONE on TNT 1",
         "round": 2,
-        "time": "1:50"
+        "time": "2:24"
       },
       {
-        "opponent": "Marc Diakiese",
+        "opponent": "Danny Kingad",
         "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC on ESPN: Thompson vs. Holland",
+        "event": "2019 in ONE Championship#Part 1",
         "round": 3,
         "time": "5:00"
       },
       {
-        "opponent": "Jamie Mullarkey",
+        "opponent": "Tatsumitsu Wada",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "2019 in ONE Championship#ONE Championship: Dawn Of Heroes",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Yuya Wakamatsu",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "2019 in ONE Championship#ONE Championship: A New Era",
+        "round": 2,
+        "time": "2:40"
+      },
+      {
+        "opponent": "Henry Cejudo",
         "result": "L",
         "method": "Decision (split)",
-        "event": "UFC on ESPN: dos Anjos vs. Fiziev",
-        "round": 3,
+        "event": "UFC 227",
+        "round": 5,
         "time": "5:00"
       },
       {
-        "opponent": "Alan Patrick (fighter)",
+        "opponent": "Ray Borg",
         "result": "W",
-        "method": "KO (punches)",
-        "event": "UFC on ESPN: Błachowicz vs. Rakić",
-        "round": 2,
-        "time": "3:22"
+        "method": "Submission (armbar)",
+        "event": "UFC 216",
+        "round": 5,
+        "time": "3:15"
       },
       {
-        "opponent": "Clay Guida",
-        "result": "L",
+        "opponent": "Wilson Reis",
+        "result": "W",
+        "method": "Submission (armbar)",
+        "event": "UFC on Fox: Johnson vs. Reis",
+        "round": 3,
+        "time": "4:49"
+      },
+      {
+        "opponent": "Tim Elliott",
+        "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Overeem vs. Volkov",
-        "round": 3,
+        "event": "The Ultimate Fighter: Tournament of Champions#The Ultimate Fighter 24 Finale",
+        "round": 5,
         "time": "5:00"
       },
       {
-        "opponent": "Thiago Moisés",
-        "result": "L",
-        "method": "Submission (achilles lock)",
-        "event": "UFC Fight Night: Smith vs. Teixeira",
-        "round": 2,
-        "time": "0:25"
-      },
-      {
-        "opponent": "Stevie Ray (fighter)",
-        "result": "L",
-        "method": "Decision (majority)",
-        "event": "UFC Fight Night: Maia vs. Askren",
-        "round": 3,
-        "time": "5:00"
+        "opponent": "Henry Cejudo",
+        "result": "W",
+        "method": "TKO (knees to the body)",
+        "event": "UFC 197",
+        "round": 1,
+        "time": "2:49"
       }
     ],
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/image/fighter_images/SHADOW_Fighter_fullLength_BLUE.png?VersionId=Om_hItmX1XM4gJZUDxmeO._luirl8gW7&amp;itok=ij6lbEqO",
@@ -58527,5 +58527,96 @@
       "subAvg": "0.0"
     },
     "statsSyncedAt": "2026-11-30T22:01:13.597Z"
+  },
+  {
+    "id": "chris-gutierrez",
+    "name": "Chris Gutierrez",
+    "record": {
+      "wins": 22,
+      "losses": 7,
+      "draws": 2
+    },
+    "last5": [
+      {
+        "opponent": "Farid Basharat",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 320",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "John Castañeda",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC on ESPN: Machado Garry vs. Prates",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Quang Le",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Tybura vs. Spivac 2",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Song Yadong",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Song vs. Gutiérrez",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alateng Heili",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Yusuff vs. Barboza",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Pedro Munhoz",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Holloway vs. Allen",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Frankie Edgar",
+        "result": "W",
+        "method": "KO (knee)",
+        "event": "UFC 281",
+        "round": 1,
+        "time": "2:01"
+      },
+      {
+        "opponent": "Danaa Batgerel",
+        "result": "W",
+        "method": "TKO (spinning backfist and elbows)",
+        "event": "UFC on ESPN: Blaydes vs. Daukaus",
+        "round": 2,
+        "time": "2:34"
+      },
+      {
+        "opponent": "Felipe Colares",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC Fight Night: Dern vs. Rodriguez",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Andre Ewell",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 258",
+        "round": 3,
+        "time": "5:00"
+      }
+    ]
   }
 ]

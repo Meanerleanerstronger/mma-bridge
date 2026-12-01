@@ -43197,89 +43197,89 @@
     "name": "John Garza",
     "record": {
       "wins": 24,
-      "losses": 19,
-      "draws": 0
+      "losses": 4,
+      "draws": 1
     },
     "last5": [
       {
-        "opponent": "Daniel Zellhuber",
+        "opponent": "Adriano Moraes (fighter)",
         "result": "W",
-        "method": "Decision (unanimous)",
-        "event": "UFC 318",
-        "round": 3,
-        "time": "5:00"
+        "method": "KO (flying knee)",
+        "event": "ONE on Prime Video 1",
+        "round": 4,
+        "time": "3:50"
       },
       {
-        "opponent": "Ottman Azaitar",
-        "result": "W",
-        "method": "KO (punch)",
-        "event": "UFC on ESPN: Covington vs. Buckley",
-        "round": 2,
-        "time": "2:03"
-      },
-      {
-        "opponent": "Darrius Flowers",
-        "result": "W",
-        "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Hermansson vs. Pyfer",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "opponent": "Carlos Diego Ferreira",
+        "opponent": "Adriano Moraes (fighter)",
         "result": "L",
-        "method": "KO (punch)",
-        "event": "UFC Fight Night: Dern vs. Hill",
+        "method": "KO (knee)",
+        "event": "2021 in ONE Championship#ONE on TNT 1",
         "round": 2,
-        "time": "1:50"
+        "time": "2:24"
       },
       {
-        "opponent": "Marc Diakiese",
+        "opponent": "Danny Kingad",
         "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC on ESPN: Thompson vs. Holland",
+        "event": "2019 in ONE Championship#Part 1",
         "round": 3,
         "time": "5:00"
       },
       {
-        "opponent": "Jamie Mullarkey",
+        "opponent": "Tatsumitsu Wada",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "2019 in ONE Championship#ONE Championship: Dawn Of Heroes",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Yuya Wakamatsu",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "2019 in ONE Championship#ONE Championship: A New Era",
+        "round": 2,
+        "time": "2:40"
+      },
+      {
+        "opponent": "Henry Cejudo",
         "result": "L",
         "method": "Decision (split)",
-        "event": "UFC on ESPN: dos Anjos vs. Fiziev",
-        "round": 3,
+        "event": "UFC 227",
+        "round": 5,
         "time": "5:00"
       },
       {
-        "opponent": "Alan Patrick (fighter)",
+        "opponent": "Ray Borg",
         "result": "W",
-        "method": "KO (punches)",
-        "event": "UFC on ESPN: Błachowicz vs. Rakić",
-        "round": 2,
-        "time": "3:22"
+        "method": "Submission (armbar)",
+        "event": "UFC 216",
+        "round": 5,
+        "time": "3:15"
       },
       {
-        "opponent": "Clay Guida",
-        "result": "L",
+        "opponent": "Wilson Reis",
+        "result": "W",
+        "method": "Submission (armbar)",
+        "event": "UFC on Fox: Johnson vs. Reis",
+        "round": 3,
+        "time": "4:49"
+      },
+      {
+        "opponent": "Tim Elliott",
+        "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Overeem vs. Volkov",
-        "round": 3,
+        "event": "The Ultimate Fighter: Tournament of Champions#The Ultimate Fighter 24 Finale",
+        "round": 5,
         "time": "5:00"
       },
       {
-        "opponent": "Thiago Moisés",
-        "result": "L",
-        "method": "Submission (achilles lock)",
-        "event": "UFC Fight Night: Smith vs. Teixeira",
-        "round": 2,
-        "time": "0:25"
-      },
-      {
-        "opponent": "Stevie Ray (fighter)",
-        "result": "L",
-        "method": "Decision (majority)",
-        "event": "UFC Fight Night: Maia vs. Askren",
-        "round": 3,
-        "time": "5:00"
+        "opponent": "Henry Cejudo",
+        "result": "W",
+        "method": "TKO (knees to the body)",
+        "event": "UFC 197",
+        "round": 1,
+        "time": "2:49"
       }
     ],
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/image/fighter_images/SHADOW_Fighter_fullLength_BLUE.png?VersionId=Om_hItmX1XM4gJZUDxmeO._luirl8gW7&amp;itok=ij6lbEqO",
@@ -55777,16 +55777,16 @@
     ],
     "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2022-03/ab196166-a590-473d-b98e-3404a5f0f8b4%252FROMERO_ANTHONY_R.png?itok=zEXid5_W",
     "stats": {
-      "slpm": "0.00",
-      "strAcc": "0%",
-      "sapm": "0.00",
-      "strDef": "0%",
-      "tdAvg": "0.00",
-      "tdAcc": "0%",
+      "slpm": "2.62",
+      "strAcc": "35%",
+      "sapm": "6.85",
+      "strDef": "54%",
+      "tdAvg": "3.02",
+      "tdAcc": "100%",
       "tdDef": "0%",
       "subAvg": "0.0"
     },
-    "statsSyncedAt": "2026-10-01T16:02:52.592Z"
+    "statsSyncedAt": "2026-11-30T22:01:15.991Z"
   },
   {
     "id": "aleksandre-topuria",
@@ -58415,7 +58415,19 @@
         "round": 2,
         "time": "0:14"
       }
-    ]
+    ],
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/MILLER_TRENT_L_08-26.png?itok=5wieQtRA",
+    "stats": {
+      "slpm": "2.13",
+      "strAcc": "32%",
+      "sapm": "5.94",
+      "strDef": "47%",
+      "tdAvg": "3.36",
+      "tdAcc": "50%",
+      "tdDef": "0%",
+      "subAvg": "1.7"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:01.990Z"
   },
   {
     "id": "smilla-sundell",
@@ -58449,6 +58461,161 @@
         "event": "Tuff-N-Uff 151",
         "round": 1,
         "time": "4:54"
+      }
+    ],
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-10/SUNDELL_SMILLA_L_10-13.png?itok=Gmp39_jz",
+    "stats": {
+      "slpm": "7.07",
+      "strAcc": "29%",
+      "sapm": "5.67",
+      "strDef": "55%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "0%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:04.254Z"
+  },
+  {
+    "id": "ezra-elliott",
+    "name": "Ezra Elliott",
+    "stats": {
+      "slpm": "0.40",
+      "strAcc": "54%",
+      "sapm": "0.47",
+      "strDef": "65%",
+      "tdAvg": "12.00",
+      "tdAcc": "66%",
+      "tdDef": "100%",
+      "subAvg": "3.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:07.252Z"
+  },
+  {
+    "id": "ramon-taveras",
+    "name": "Ramon Taveras",
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-01/TAVERAS_RAMON_L_01-20.png?itok=GHrQbw6B",
+    "stats": {
+      "slpm": "4.07",
+      "strAcc": "43%",
+      "sapm": "6.45",
+      "strDef": "54%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "72%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:09.991Z"
+  },
+  {
+    "id": "roman-puga",
+    "name": "Roman Puga",
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/PUGA_ROMAN_L_08-18.png?itok=z8arsh1H"
+  },
+  {
+    "id": "christopher-alvidrez",
+    "name": "Christopher Alvidrez",
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-10/ALVIDREZ_CHRISTOPHER_R_09-30.png?itok=z9x2nDHm",
+    "stats": {
+      "slpm": "6.97",
+      "strAcc": "62%",
+      "sapm": "2.11",
+      "strDef": "50%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "100%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-11-30T22:01:13.597Z"
+  },
+  {
+    "id": "chris-gutierrez",
+    "name": "Chris Gutierrez",
+    "record": {
+      "wins": 22,
+      "losses": 7,
+      "draws": 2
+    },
+    "last5": [
+      {
+        "opponent": "Farid Basharat",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 320",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "John Castañeda",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC on ESPN: Machado Garry vs. Prates",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Quang Le",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Tybura vs. Spivac 2",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Song Yadong",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Song vs. Gutiérrez",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alateng Heili",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Yusuff vs. Barboza",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Pedro Munhoz",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Holloway vs. Allen",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Frankie Edgar",
+        "result": "W",
+        "method": "KO (knee)",
+        "event": "UFC 281",
+        "round": 1,
+        "time": "2:01"
+      },
+      {
+        "opponent": "Danaa Batgerel",
+        "result": "W",
+        "method": "TKO (spinning backfist and elbows)",
+        "event": "UFC on ESPN: Blaydes vs. Daukaus",
+        "round": 2,
+        "time": "2:34"
+      },
+      {
+        "opponent": "Felipe Colares",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC Fight Night: Dern vs. Rodriguez",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Andre Ewell",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 258",
+        "round": 3,
+        "time": "5:00"
       }
     ]
   }
