@@ -16516,8 +16516,8 @@
         "titleFight": false,
         "ranked": false,
         "slot": "",
-        "imgA": "",
-        "imgB": ""
+        "imgA": "https://ufc.com/images/styles/athlete_bio_full_body/s3/image/fighter_images/SHADOW_Fighter_fullLength_RED.png?VersionId=niQpXmYT1tbiETIDAxTsCI5FDbiNt9kI&amp;itok=DfVddCfn",
+        "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-02/BRYZCEK_ROBERT_L_02-10.png"
       }
     ]
   },
@@ -16609,8 +16609,8 @@
         "titleFight": false,
         "ranked": false,
         "slot": "",
-        "imgA": "",
-        "imgB": ""
+        "imgA": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-03/HOOPER_CHASE_L_03-28.png",
+        "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-04/PADILLA_CHRIS_L_04-11.png"
       }
     ],
     "earlyPrelims": [
@@ -16635,17 +16635,6 @@
         "slot": "",
         "imgA": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-10/CONCEICAO_ROQUE_L.png?itok=uQ7JhFFY",
         "imgB": "https://ufc.com/images/styles/athlete_bio_full_body/s3/image/fighter_images/SHADOW_Fighter_fullLength_RED.png?VersionId=niQpXmYT1tbiETIDAxTsCI5FDbiNt9kI&amp;itok=DfVddCfn"
-      },
-      {
-        "a": "Chris Gutierrez",
-        "b": "Cody Haddon",
-        "weight": "Bantamweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "slot": "",
-        "imgA": "",
-        "imgB": ""
       }
     ],
     "droppedFights": [
@@ -16666,6 +16655,12 @@
         "b": "Charles Johnson",
         "reason": "removed from the card",
         "droppedAt": "2026-11-22T15:48:56.356Z"
+      },
+      {
+        "a": "Chris Gutierrez",
+        "b": "Cody Haddon",
+        "reason": "removed from the card",
+        "droppedAt": "2026-12-02T05:15:37.157Z"
       }
     ]
   },
