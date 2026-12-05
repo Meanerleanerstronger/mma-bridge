@@ -31308,6 +31308,14 @@
     "nickname": "Pastor",
     "last5": [
       {
+        "opponent": "Bruno Silva",
+        "result": "W",
+        "method": "Sub",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 1,
+        "time": null
+      },
+      {
         "opponent": "Cody Durden",
         "result": "L",
         "method": "Decision (unanimous)",
@@ -32163,6 +32171,14 @@
       "draws": 0
     },
     "last5": [
+      {
+        "opponent": "Anvarbek Daniyalbekov",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      },
       {
         "opponent": "Rodolfo Vieira",
         "result": "L",
@@ -34145,6 +34161,14 @@
     },
     "nickname": "Matuto",
     "last5": [
+      {
+        "opponent": "JunYong Park",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      },
       {
         "opponent": "Roman Kopylov",
         "result": "L",
@@ -46767,6 +46791,14 @@
     },
     "last5": [
       {
+        "opponent": "Hecher Sosa",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      },
+      {
         "opponent": "Cody Gibson",
         "result": "W",
         "method": "Sub",
@@ -47196,6 +47228,14 @@
       "draws": 0
     },
     "last5": [
+      {
+        "opponent": "Elves Brener",
+        "result": "L",
+        "method": "KO/TKO",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 2,
+        "time": null
+      },
       {
         "opponent": "Kyle Prepolec",
         "result": "W",
@@ -53975,6 +54015,14 @@
     "nickname": "The Ineffable",
     "last5": [
       {
+        "opponent": "Pavel Andrusca",
+        "result": "L",
+        "method": "",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 3,
+        "time": null
+      },
+      {
         "opponent": "Ilimbek Akylbek Uulu",
         "result": "L",
         "method": "",
@@ -54108,6 +54156,14 @@
       "draws": 0
     },
     "last5": [
+      {
+        "opponent": "Mateusz Rębecki",
+        "result": "W",
+        "method": "KO/TKO",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 2,
+        "time": null
+      },
       {
         "opponent": "Josiah Harrell",
         "result": "W",
@@ -56948,6 +57004,14 @@
     },
     "last5": [
       {
+        "opponent": "Jafel Filho",
+        "result": "L",
+        "method": "Sub",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 1,
+        "time": null
+      },
+      {
         "opponent": "Marc-André Barriault",
         "result": "L",
         "method": "KO (elbows and punches)",
@@ -57051,6 +57115,14 @@
       "draws": 0
     },
     "last5": [
+      {
+        "opponent": "Marco Tulio",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      },
       {
         "opponent": "Ikram Aliskerov",
         "result": "L",
@@ -57187,7 +57259,17 @@
       "wins": 9,
       "losses": 0,
       "draws": 0
-    }
+    },
+    "last5": [
+      {
+        "opponent": "Mehemmedeli Osmanli",
+        "result": "W",
+        "method": "",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": 3,
+        "time": null
+      }
+    ]
   },
   {
     "id": "modestino-rodrigues",
@@ -57208,7 +57290,17 @@
       "wins": 8,
       "losses": 1,
       "draws": 0
-    }
+    },
+    "last5": [
+      {
+        "opponent": "Matthieu Letho Duclos",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      }
+    ]
   },
   {
     "id": "matthieu-letho-duclos",
@@ -57229,7 +57321,17 @@
       "tdDef": "100%",
       "subAvg": "0.0"
     },
-    "statsSyncedAt": "2026-12-03T11:01:21.274Z"
+    "statsSyncedAt": "2026-12-03T11:01:21.274Z",
+    "last5": [
+      {
+        "opponent": "Modestino Rodrigues",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      }
+    ]
   },
   {
     "id": "hecher-sosa",
@@ -57251,7 +57353,17 @@
       "losses": 1,
       "draws": 0
     },
-    "nickname": "Guanche Warrior"
+    "nickname": "Guanche Warrior",
+    "last5": [
+      {
+        "opponent": "Abdul Hussein",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      }
+    ]
   },
   {
     "id": "rabindra-dhant",
@@ -58680,7 +58792,17 @@
       "losses": 1,
       "draws": 0
     },
-    "nickname": "The Destroyer"
+    "nickname": "The Destroyer",
+    "last5": [
+      {
+        "opponent": "Robert Bryczek",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Adesanya vs Magomedov",
+        "round": null,
+        "time": null
+      }
+    ]
   },
   {
     "id": "chris-ewert",
