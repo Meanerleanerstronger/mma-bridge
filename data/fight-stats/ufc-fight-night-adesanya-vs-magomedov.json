@@ -1,0 +1,167 @@
+{
+  "eventId": "ufc-fight-night-adesanya-vs-magomedov",
+  "eventName": "UFC Fight Night: Adesanya vs Magomedov",
+  "fights": [
+    {
+      "fighter1": "Roman Kopylov Israel Adesanya",
+      "fighter2": "Ian Machado Garry Yaroslav Amosov",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "76114",
+          "totalStr": "00",
+          "td": "Middleweight",
+          "subAtt": 5,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 0",
+          "sigStr": "5016",
+          "totalStr": "20",
+          "td": "Welterweight",
+          "subAtt": 4,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "Luke Riley Gabriel Santos",
+      "fighter2": "Levan Chokheli Islam Dulatov",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "8752",
+          "totalStr": "00",
+          "td": "Featherweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "1 0",
+          "sigStr": "6440",
+          "totalStr": "01",
+          "td": "Welterweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "Mairon Santos Akbar Abdullaev",
+      "fighter2": "Magomed Tuchalov Ion Cutelaba",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "1 0",
+          "sigStr": "1243",
+          "totalStr": "00",
+          "td": "Lightweight",
+          "subAtt": 2,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 0",
+          "sigStr": "3445",
+          "totalStr": "00",
+          "td": "LightHeavyweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "Uran Satybaldiev Ivan Gnizditskiy",
+      "fighter2": "Abdul Hussein Hecher Sosa",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "3422",
+          "totalStr": "01",
+          "td": "LightHeavyweight",
+          "subAtt": 2,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 0",
+          "sigStr": "9365",
+          "totalStr": "00",
+          "td": "Bantamweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "Elves Brener Mateusz Rebecki",
+      "fighter2": "Matthieu Letho-Duclos Modestino Rodrigues",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "4913",
+          "totalStr": "10",
+          "td": "Lightweight",
+          "subAtt": 2,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 1",
+          "sigStr": "5938",
+          "totalStr": "03",
+          "td": "Middleweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "Jafel Filho Bruno Silva",
+      "fighter2": "Pavel Andrusca Mahammadali Osmanli",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "75",
+          "totalStr": "20",
+          "td": "Flyweight",
+          "subAtt": 1,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 1",
+          "sigStr": "3441",
+          "totalStr": "01",
+          "td": "Bantamweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    },
+    {
+      "fighter1": "JunYong Park Marco Tulio",
+      "fighter2": "Anvarbek Daniyalbekov Robert Bryczek",
+      "winner": null,
+      "stats": {
+        "fighter1": {
+          "kd": "0 0",
+          "sigStr": "3127",
+          "totalStr": "10",
+          "td": "Middleweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        },
+        "fighter2": {
+          "kd": "0 0",
+          "sigStr": "8315",
+          "totalStr": "00",
+          "td": "Middleweight",
+          "subAtt": 3,
+          "ctrlTime": "0:00"
+        }
+      }
+    }
+  ]
+}
