@@ -56422,16 +56422,16 @@
       }
     ],
     "stats": {
-      "slpm": "0.00",
-      "strAcc": "0%",
-      "sapm": "0.00",
-      "strDef": "0%",
+      "slpm": "3.99",
+      "strAcc": "32%",
+      "sapm": "6.71",
+      "strDef": "54%",
       "tdAvg": "0.00",
       "tdAcc": "0%",
       "tdDef": "0%",
       "subAvg": "0.0"
     },
-    "statsSyncedAt": "2026-10-09T15:52:15.675Z",
+    "statsSyncedAt": "2026-12-08T21:11:26.171Z",
     "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/image/2022-02/womens-silhouette-RED-corner.png?itok=SXsY1AgG",
     "nickname": "Mack-Judo"
   },
@@ -58960,5 +58960,187 @@
       "subAvg": "0.0"
     },
     "statsSyncedAt": "2026-12-05T17:47:02.579Z"
+  },
+  {
+    "id": "josiane-nunes",
+    "name": "Josiane Nunes",
+    "record": {
+      "wins": 10,
+      "losses": 4,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Priscila Cachoeira",
+        "result": "L",
+        "method": "KO (punch)",
+        "event": "UFC Fight Night: Vettori vs. Dolidze 2",
+        "round": 1,
+        "time": "2:46"
+      },
+      {
+        "opponent": "Jacqueline Cavalcanti",
+        "result": "L",
+        "method": "Decision (split)",
+        "event": "UFC on ESPN: Cannonier vs. Borralho",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Chelsea Chandler",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Tuivasa vs. Tybura",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Zarah Fairn",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 283",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Ramona Pascual",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Makhachev vs. Green",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Bea Malecki",
+        "result": "W",
+        "method": "KO (punch)",
+        "event": "UFC on ESPN: Cannonier vs. Gastelum",
+        "round": 1,
+        "time": "4:54"
+      },
+      {
+        "opponent": "Quezia Zbonik",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "Forze MMA 1",
+        "round": 2,
+        "time": "2:31"
+      },
+      {
+        "opponent": "Dione Barbosa de Lima",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "Katana Fight 10",
+        "round": 2,
+        "time": "4:36"
+      },
+      {
+        "opponent": "Juliana Araujo",
+        "result": "W",
+        "method": "KO (punch)",
+        "event": "Curitiba Top Fight 12",
+        "round": 2,
+        "time": "3:51"
+      },
+      {
+        "opponent": "Ariele Ribeiro",
+        "result": "W",
+        "method": "KO (punches)",
+        "event": "Sicario MMA 4",
+        "round": 2,
+        "time": "3:52"
+      }
+    ]
+  },
+  {
+    "id": "jimmy-crute",
+    "name": "Jimmy Crute",
+    "record": {
+      "wins": 14,
+      "losses": 4,
+      "draws": 2
+    },
+    "last5": [
+      {
+        "opponent": "Ivan Erslan",
+        "result": "W",
+        "method": "Submission (reverse can opener)",
+        "event": "UFC Fight Night: Ulberg vs. Reyes",
+        "round": 1,
+        "time": "3:19"
+      },
+      {
+        "opponent": "Marcin Prachnio",
+        "result": "W",
+        "method": "Submission (armbar)",
+        "event": "UFC 318",
+        "round": 1,
+        "time": "4:41"
+      },
+      {
+        "opponent": "Rodolfo Bellato",
+        "result": "D",
+        "method": "Draw (majority)",
+        "event": "UFC 312",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alonzo Menifield",
+        "result": "L",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC 290",
+        "round": 2,
+        "time": "1:55"
+      },
+      {
+        "opponent": "Jamahal Hill",
+        "result": "L",
+        "method": "KO (punches)",
+        "event": "UFC on ESPN: Font vs. Aldo",
+        "round": 1,
+        "time": "0:48"
+      },
+      {
+        "opponent": "Anthony Smith (fighter)",
+        "result": "L",
+        "method": "TKO (doctor stoppage)",
+        "event": "UFC 261",
+        "round": 1,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Modestas Bukauskas",
+        "result": "W",
+        "method": "KO (punches)",
+        "event": "UFC Fight Night: Ortega vs. The Korean Zombie",
+        "round": 1,
+        "time": "2:01"
+      },
+      {
+        "opponent": "Michał Oleksiejczuk",
+        "result": "W",
+        "method": "Submission (kimura)",
+        "event": "UFC Fight Night: Felder vs. Hooker",
+        "round": 1,
+        "time": "3:29"
+      },
+      {
+        "opponent": "Misha Cirkunov",
+        "result": "L",
+        "method": "Submission (Peruvian necktie)",
+        "event": "UFC Fight Night: Cowboy vs. Gaethje",
+        "round": 1,
+        "time": "3:38"
+      },
+      {
+        "opponent": "Sam Alvey",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC 234",
+        "round": 1,
+        "time": "2:49"
+      }
+    ]
   }
 ]
