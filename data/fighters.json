@@ -1050,7 +1050,7 @@
     "ranking": "#12",
     "ranking_change": 0,
     "record": {
-      "wins": 28,
+      "wins": 27,
       "losses": 9,
       "draws": 0
     },
@@ -3314,8 +3314,8 @@
     "ranking": "#8",
     "ranking_change": 1,
     "record": {
-      "wins": 24,
-      "losses": 10,
+      "wins": 23,
+      "losses": 9,
       "draws": 2
     },
     "height": "5'7\"",
@@ -6738,7 +6738,7 @@
     "ranking": "#2",
     "ranking_change": 2,
     "record": {
-      "wins": 24,
+      "wins": 23,
       "losses": 7,
       "draws": 0
     },
@@ -17678,7 +17678,7 @@
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-05/PEREZ_ALEX_L_05-30.png",
     "record": {
       "wins": 26,
-      "losses": 11,
+      "losses": 10,
       "draws": 0
     },
     "last5": [
@@ -19545,8 +19545,8 @@
     "name": "Marc-Andre Barriault",
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-05/BARRIAULT_MARC-ANDRE_L_05-10.png",
     "record": {
-      "wins": 18,
-      "losses": 11,
+      "wins": 17,
+      "losses": 9,
       "draws": 0
     },
     "last5": [
@@ -33917,8 +33917,8 @@
     "name": "Jared Gordon",
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-05/GORDON_JARED_L_05-17.png",
     "record": {
-      "wins": 21,
-      "losses": 10,
+      "wins": 19,
+      "losses": 6,
       "draws": 0
     },
     "last5": [
@@ -42690,7 +42690,7 @@
     "id": "chidi-njokuani",
     "name": "Chidi Njokuani",
     "record": {
-      "wins": 26,
+      "wins": 25,
       "losses": 12,
       "draws": 0
     },
@@ -43326,9 +43326,9 @@
     "id": "john-garza",
     "name": "John Garza",
     "record": {
-      "wins": 6,
-      "losses": 2,
-      "draws": 0
+      "wins": 24,
+      "losses": 4,
+      "draws": 1
     },
     "last5": [
       {
@@ -43555,8 +43555,8 @@
     "id": "neil-magny",
     "name": "Neil Magny",
     "record": {
-      "wins": 32,
-      "losses": 15,
+      "wins": 31,
+      "losses": 14,
       "draws": 0
     },
     "last5": [
@@ -44116,8 +44116,8 @@
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-12/NZECHUKWU_KENNEDY_L_12-13.png",
     "record": {
       "wins": 14,
-      "losses": 7,
-      "draws": 1
+      "losses": 6,
+      "draws": 0
     },
     "last5": [
       {
@@ -47715,7 +47715,7 @@
     "weightClass": "Featherweight",
     "ranking": "#5",
     "record": {
-      "wins": 21,
+      "wins": 20,
       "losses": 5,
       "draws": 0
     },
@@ -54477,7 +54477,7 @@
     "id": "roberto-soldi",
     "name": "Roberto Soldić",
     "record": {
-      "wins": 22,
+      "wins": 21,
       "losses": 4,
       "draws": 0
     },
@@ -58596,8 +58596,8 @@
     "id": "trent-miller",
     "name": "Trent Miller",
     "record": {
-      "wins": 1,
-      "losses": 1,
+      "wins": 39,
+      "losses": 20,
       "draws": 0
     },
     "last5": [
@@ -58699,7 +58699,7 @@
     "id": "smilla-sundell",
     "name": "Smilla Sundell",
     "record": {
-      "wins": 1,
+      "wins": 3,
       "losses": 0,
       "draws": 0
     },
@@ -58815,7 +58815,7 @@
     "name": "Chris Gutierrez",
     "record": {
       "wins": 22,
-      "losses": 6,
+      "losses": 7,
       "draws": 2
     },
     "last5": [
@@ -59167,5 +59167,96 @@
       "subAvg": "2.0"
     },
     "statsSyncedAt": "2026-12-09T23:56:07.487Z"
+  },
+  {
+    "id": "cezary-oleksiejczuk",
+    "name": "Cezary Oleksiejczuk",
+    "record": {
+      "wins": 22,
+      "losses": 9,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Marc-André Barriault",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Bautista vs. Oliveira",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Gerald Meerschaert",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC 319",
+        "round": 1,
+        "time": "3:03"
+      },
+      {
+        "opponent": "Sedriques Dumas",
+        "result": "W",
+        "method": "TKO (punches and elbows)",
+        "event": "UFC 314",
+        "round": 1,
+        "time": "2:49"
+      },
+      {
+        "opponent": "Sharabutdin Magomedov",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ABC: Sandhagen vs. Nurmagomedov",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Kevin Holland",
+        "result": "L",
+        "method": "Technical Submission (armbar)",
+        "event": "UFC 302",
+        "round": 1,
+        "time": "1:34"
+      },
+      {
+        "opponent": "Michel Pereira",
+        "result": "L",
+        "method": "Technical Submission (rear-naked choke)",
+        "event": "UFC 299",
+        "round": 1,
+        "time": "1:01"
+      },
+      {
+        "opponent": "Chidi Njokuani",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Holloway vs. The Korean Zombie",
+        "round": 1,
+        "time": "4:16"
+      },
+      {
+        "opponent": "Caio Borralho",
+        "result": "L",
+        "method": "Submission (rear-naked choke)",
+        "event": "UFC on ESPN: Song vs. Simón",
+        "round": 2,
+        "time": "2:49"
+      },
+      {
+        "opponent": "Cody Brundage",
+        "result": "W",
+        "method": "KO (punches)",
+        "event": "UFC Fight Night: Cannonier vs. Strickland",
+        "round": 1,
+        "time": "3:16"
+      },
+      {
+        "opponent": "Sam Alvey",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC on ESPN: Santos vs. Hill",
+        "round": 1,
+        "time": "1:56"
+      }
+    ]
   }
 ]
