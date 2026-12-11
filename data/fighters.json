@@ -59258,26 +59258,81 @@
         "time": "1:56"
       }
     ],
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-12/OLEKSIEJZCUK_CEZARY_R_12-13.png?itok=KNr7_7g_"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-12/OLEKSIEJZCUK_CEZARY_R_12-13.png?itok=KNr7_7g_",
+    "stats": {
+      "slpm": "1.99",
+      "strAcc": "86%",
+      "sapm": "0.77",
+      "strDef": "47%",
+      "tdAvg": "5.77",
+      "tdAcc": "85%",
+      "tdDef": "100%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-12-11T02:23:13.377Z"
   },
   {
     "id": "carlos-vera",
     "name": "Carlos Vera",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/VERA_CARLOS_L_03-15.png?itok=nWS82gHJ"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/VERA_CARLOS_L_03-15.png?itok=nWS82gHJ",
+    "stats": {
+      "slpm": "1.53",
+      "strAcc": "57%",
+      "sapm": "2.79",
+      "strDef": "49%",
+      "tdAvg": "0.00",
+      "tdAcc": "0%",
+      "tdDef": "25%",
+      "subAvg": "1.6"
+    },
+    "statsSyncedAt": "2026-12-11T02:23:15.796Z"
   },
   {
     "id": "taner-trembley",
     "name": "Taner Trembley",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/TREMBLEY_TANER_R_08-18.png?itok=iasgCf33"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-08/TREMBLEY_TANER_R_08-18.png?itok=iasgCf33",
+    "stats": {
+      "slpm": "9.20",
+      "strAcc": "45%",
+      "sapm": "12.40",
+      "strDef": "46%",
+      "tdAvg": "1.00",
+      "tdAcc": "9%",
+      "tdDef": "0%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-12-11T02:23:18.281Z"
   },
   {
     "id": "sean-king-iii",
     "name": "Sean King III",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-09/KING_III_SEAN_L_09-12.png?itok=C_M3qlt7"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-09/KING_III_SEAN_L_09-12.png?itok=C_M3qlt7",
+    "stats": {
+      "slpm": "11.67",
+      "strAcc": "53%",
+      "sapm": "5.00",
+      "strDef": "50%",
+      "tdAvg": "25.00",
+      "tdAcc": "100%",
+      "tdDef": "0%",
+      "subAvg": "0.0"
+    },
+    "statsSyncedAt": "2026-12-11T02:23:21.387Z"
   },
   {
     "id": "ryan-loder",
     "name": "Ryan Loder",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-05/LODER_RYAN_L_05-03.png?itok=Ns7dOtCD"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-05/LODER_RYAN_L_05-03.png?itok=Ns7dOtCD",
+    "stats": {
+      "slpm": "5.10",
+      "strAcc": "69%",
+      "sapm": "2.46",
+      "strDef": "50%",
+      "tdAvg": "1.37",
+      "tdAcc": "14%",
+      "tdDef": "100%",
+      "subAvg": "1.4"
+    },
+    "statsSyncedAt": "2026-12-11T02:23:23.796Z"
   }
 ]
