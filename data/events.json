@@ -17435,7 +17435,30 @@
     "poster": "",
     "status": "upcoming",
     "start_time": null,
-    "mainCard": [],
+    "mainCard": [
+      {
+        "a": "Sean Strickland",
+        "b": "Nassourdine Imavov",
+        "weight": "Middleweight",
+        "rounds": "5 Rds",
+        "titleFight": false,
+        "ranked": false,
+        "slot": "main",
+        "imgA": "",
+        "imgB": ""
+      },
+      {
+        "a": "Jorge Masvidal",
+        "b": "Mike Perry",
+        "weight": "Welterweight",
+        "rounds": "3 Rds",
+        "titleFight": false,
+        "ranked": false,
+        "slot": "comain",
+        "imgA": "",
+        "imgB": ""
+      }
+    ],
     "prelims": [],
     "earlyPrelims": []
   },
@@ -17445,6 +17468,21 @@
     "type": "FIGHT NIGHT",
     "date": "Sat, Feb 27, 2027",
     "isoDate": "2027-02-27",
+    "location": "",
+    "venue": "",
+    "poster": "",
+    "status": "upcoming",
+    "start_time": null,
+    "mainCard": [],
+    "prelims": [],
+    "earlyPrelims": []
+  },
+  {
+    "id": "ufc-fight-night-japan",
+    "name": "UFC Fight Night: Japan",
+    "type": "FIGHT NIGHT",
+    "date": "Sat, Mar 27, 2027",
+    "isoDate": "2027-03-27",
     "location": "",
     "venue": "",
     "poster": "",
