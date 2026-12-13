@@ -17434,7 +17434,7 @@
     "venue": "",
     "poster": "",
     "status": "upcoming",
-    "start_time": null,
+    "start_time": "2027-02-21T01:00:00.000Z",
     "mainCard": [
       {
         "a": "Sean Strickland",
@@ -17442,10 +17442,10 @@
         "weight": "Middleweight",
         "rounds": "5 Rds",
         "titleFight": false,
-        "ranked": false,
+        "ranked": true,
         "slot": "main",
-        "imgA": "",
-        "imgB": ""
+        "imgA": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-01/STRICKLAND_SEAN_L_BELT_01-20.png",
+        "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-09/IMAVOV_NASSOURDINE_L_09-06.png"
       },
       {
         "a": "Jorge Masvidal",
@@ -17455,8 +17455,8 @@
         "titleFight": false,
         "ranked": false,
         "slot": "comain",
-        "imgA": "",
-        "imgB": ""
+        "imgA": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2023-06/MASVIDAL_JORGE_L_04-08.png?itok=HY-pCa7o",
+        "imgB": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2021-04/68841%252Fprofile-galery%252Ffullbodyleft-picture%252FPERRY_MIKE_L_04-10.png?itok=9s6hBQMT"
       }
     ],
     "prelims": [],
