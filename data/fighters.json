@@ -56622,16 +56622,16 @@
       }
     ],
     "stats": {
-      "slpm": "3.30",
+      "slpm": "3.73",
       "strAcc": "46%",
-      "sapm": "4.56",
-      "strDef": "39%",
-      "tdAvg": "2.36",
+      "sapm": "4.71",
+      "strDef": "38%",
+      "tdAvg": "2.30",
       "tdAcc": "30%",
       "tdDef": "87%",
       "subAvg": "0.8"
     },
-    "statsSyncedAt": "2026-10-14T14:23:34.246Z"
+    "statsSyncedAt": "2026-12-14T00:35:57.516Z"
   },
   {
     "id": "quentin-pasley",
@@ -59462,11 +59462,33 @@
   {
     "id": "jorge-masvidal",
     "name": "Jorge Masvidal",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2023-06/MASVIDAL_JORGE_L_04-08.png?itok=HY-pCa7o"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2023-06/MASVIDAL_JORGE_L_04-08.png?itok=HY-pCa7o",
+    "stats": {
+      "slpm": "4.05",
+      "strAcc": "47%",
+      "sapm": "3.05",
+      "strDef": "64%",
+      "tdAvg": "1.38",
+      "tdAcc": "59%",
+      "tdDef": "72%",
+      "subAvg": "0.3"
+    },
+    "statsSyncedAt": "2026-12-14T00:35:52.899Z"
   },
   {
     "id": "mike-perry",
     "name": "Mike Perry",
-    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2021-04/68841%252Fprofile-galery%252Ffullbodyleft-picture%252FPERRY_MIKE_L_04-10.png?itok=9s6hBQMT"
+    "img": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2021-04/68841%252Fprofile-galery%252Ffullbodyleft-picture%252FPERRY_MIKE_L_04-10.png?itok=9s6hBQMT",
+    "stats": {
+      "slpm": "4.32",
+      "strAcc": "47%",
+      "sapm": "5.16",
+      "strDef": "52%",
+      "tdAvg": "0.81",
+      "tdAcc": "40%",
+      "tdDef": "78%",
+      "subAvg": "0.2"
+    },
+    "statsSyncedAt": "2026-12-14T00:35:55.291Z"
   }
 ]
