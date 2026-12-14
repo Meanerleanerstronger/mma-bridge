@@ -1267,13 +1267,13 @@
       {
         "opponent": "Anthony Hernandez",
         "result": "W",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Feb. 21, 2026",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Strickland vs. Hernandez",
         "round": 3,
         "time": "2:23"
       },
       {
-        "opponent": "Dricus Du Plessis",
+        "opponent": "Dricus du Plessis",
         "result": "L",
         "method": "Decision (unanimous)",
         "event": "UFC 312",
@@ -1289,12 +1289,52 @@
         "time": "5:00"
       },
       {
-        "opponent": "Dricus Du Plessis",
+        "opponent": "Dricus du Plessis",
         "result": "L",
         "method": "Decision (split)",
         "event": "UFC 297",
         "round": 5,
         "time": "5:00"
+      },
+      {
+        "opponent": "Israel Adesanya",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 293",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Abusupiyan Magomedov",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC on ESPN: Strickland vs. Magomedov",
+        "round": 2,
+        "time": "4:20"
+      },
+      {
+        "opponent": "Nassourdine Imavov",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Strickland vs. Imavov",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Jared Cannonier",
+        "result": "L",
+        "method": "Decision (split)",
+        "event": "UFC Fight Night: Cannonier vs. Strickland",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alex Pereira",
+        "result": "L",
+        "method": "KO (punches)",
+        "event": "UFC 276",
+        "round": 1,
+        "time": "2:36"
       }
     ],
     "stats": {
@@ -9864,15 +9904,15 @@
         "opponent": "Caio Borralho",
         "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Sep. 6, 2025",
+        "event": "UFC Fight Night: Imavov vs. Borralho",
         "round": 5,
         "time": "5:00"
       },
       {
         "opponent": "Israel Adesanya",
         "result": "W",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Feb. 1, 2025",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Adesanya vs. Imavov",
         "round": 2,
         "time": "0:30"
       },
@@ -9880,25 +9920,65 @@
         "opponent": "Brendan Allen",
         "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Sep. 28, 2024",
+        "event": "UFC Fight Night: Moicano vs. Saint Denis",
         "round": 3,
         "time": "5:00"
       },
       {
-        "opponent": "Jared Cannonier",
-        "result": "W",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Jun. 8, 2024",
-        "round": 4,
-        "time": "1:34"
-      },
-      {
-        "opponent": "Roman Dolidze",
-        "result": "W",
-        "method": "Decision (majority)",
-        "event": "UFC Fight Night: Feb. 3, 2024",
+        "opponent": "Sean Strickland",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Strickland vs. Imavov",
         "round": 5,
         "time": "5:00"
+      },
+      {
+        "opponent": "Joaquin Buckley",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Gane vs. Tuivasa",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Edmen Shahbazyan",
+        "result": "W",
+        "method": "TKO (elbows)",
+        "event": "UFC 268",
+        "round": 2,
+        "time": "4:42"
+      },
+      {
+        "opponent": "Ian Heinisch",
+        "result": "W",
+        "method": "TKO (knee and punches)",
+        "event": "UFC on ESPN: Sandhagen vs. Dillashaw",
+        "round": 2,
+        "time": "3:09"
+      },
+      {
+        "opponent": "Phil Hawes",
+        "result": "L",
+        "method": "Decision (majority)",
+        "event": "UFC Fight Night: Blaydes vs. Lewis",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Jordan Williams (fighter)",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Holm vs. Aldana",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Jonathan Meunier",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "Ares FC 1",
+        "round": 1,
+        "time": "4:27"
       }
     ],
     "stats": {
@@ -59473,7 +59553,94 @@
       "tdDef": "72%",
       "subAvg": "0.3"
     },
-    "statsSyncedAt": "2026-12-14T00:35:52.899Z"
+    "statsSyncedAt": "2026-12-14T00:35:52.899Z",
+    "record": {
+      "wins": 35,
+      "losses": 17,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Gilbert Burns",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 287",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Colby Covington",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 272",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Kamaru Usman",
+        "result": "L",
+        "method": "KO (punch)",
+        "event": "UFC 261",
+        "round": 2,
+        "time": "1:02"
+      },
+      {
+        "opponent": "Kamaru Usman",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 251",
+        "round": 5,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Nate Diaz",
+        "result": "W",
+        "method": "TKO (doctor stoppage)",
+        "event": "UFC 244",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Ben Askren",
+        "result": "W",
+        "method": "KO (flying knee)",
+        "event": "UFC 239",
+        "round": 1,
+        "time": "0:05"
+      },
+      {
+        "opponent": "Darren Till",
+        "result": "W",
+        "method": "KO (punches)",
+        "event": "UFC Fight Night: Till vs. Masvidal",
+        "round": 2,
+        "time": "3:05"
+      },
+      {
+        "opponent": "Stephen Thompson (fighter)",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 217",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Demian Maia",
+        "result": "L",
+        "method": "Decision (split)",
+        "event": "UFC 211",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Donald Cerrone",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC on Fox: Shevchenko vs. Peña",
+        "round": 2,
+        "time": "1:00"
+      }
+    ]
   },
   {
     "id": "mike-perry",
@@ -59489,6 +59656,93 @@
       "tdDef": "78%",
       "subAvg": "0.2"
     },
-    "statsSyncedAt": "2026-12-14T00:35:55.291Z"
+    "statsSyncedAt": "2026-12-14T00:35:55.291Z",
+    "record": {
+      "wins": 15,
+      "losses": 9,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Brandon Jenkins",
+        "result": "L",
+        "method": "TKO (body kick and punches)",
+        "event": "Duel Arena 1",
+        "round": 1,
+        "time": "2:38"
+      },
+      {
+        "opponent": "Nate Diaz",
+        "result": "W",
+        "method": "TKO (corner stoppage)",
+        "event": "MVP MMA: Rousey vs. Carano",
+        "round": 2,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Daniel Rodriguez (fighter)",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ABC: Vettori vs. Holland",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Tim Means",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 255",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Mickey Gall",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC on ESPN: Poirier vs. Hooker",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Geoff Neal",
+        "result": "L",
+        "method": "TKO (head kick and punches)",
+        "event": "UFC 245",
+        "round": 1,
+        "time": "1:30"
+      },
+      {
+        "opponent": "Vicente Luque",
+        "result": "L",
+        "method": "Decision (split)",
+        "event": "UFC Fight Night: Shevchenko vs. Carmouche 2",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Alex Oliveira",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Jacaré vs. Hermansson",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Donald Cerrone",
+        "result": "L",
+        "method": "Submission (armbar)",
+        "event": "UFC Fight Night: The Korean Zombie vs. Rodríguez",
+        "round": 1,
+        "time": "4:46"
+      },
+      {
+        "opponent": "Paul Felder",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC 226",
+        "round": 3,
+        "time": "5:00"
+      }
+    ]
   }
 ]
