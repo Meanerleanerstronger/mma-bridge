@@ -109,13 +109,13 @@
       },
       {
         "rank": 1,
-        "name": "Alexandre Pantoja",
+        "name": "Manel Kape",
         "isChamp": false,
         "movement": "same"
       },
       {
         "rank": 1,
-        "name": "Manel Kape",
+        "name": "Alexandre Pantoja",
         "isChamp": false,
         "movement": "same"
       },
@@ -175,13 +175,13 @@
       },
       {
         "rank": 12,
-        "name": "Sumudaerji",
+        "name": "Steve Erceg",
         "isChamp": false,
         "movement": "same"
       },
       {
         "rank": 12,
-        "name": "Steve Erceg",
+        "name": "Sumudaerji",
         "isChamp": false,
         "movement": "same"
       },
@@ -275,13 +275,13 @@
       },
       {
         "rank": 12,
-        "name": "Deiveson Figueiredo",
+        "name": "Marcus McGhee",
         "isChamp": false,
         "movement": "same"
       },
       {
         "rank": 12,
-        "name": "Marcus McGhee",
+        "name": "Deiveson Figueiredo",
         "isChamp": false,
         "movement": "same"
       },
@@ -309,13 +309,13 @@
       },
       {
         "rank": 1,
-        "name": "Diego Lopes",
+        "name": "Movsar Evloev",
         "isChamp": false,
         "movement": "same"
       },
       {
         "rank": 1,
-        "name": "Movsar Evloev",
+        "name": "Diego Lopes",
         "isChamp": false,
         "movement": "same"
       },
@@ -657,15 +657,16 @@
       },
       {
         "rank": 9,
-        "name": "Israel Adesanya",
+        "name": "Christian Leroy Duncan",
         "isChamp": false,
-        "movement": "same"
+        "movement": "up",
+        "prevRank": 10
       },
       {
         "rank": 10,
-        "name": "Christian Leroy Duncan",
+        "name": "Roman Kopylov",
         "isChamp": false,
-        "movement": "same"
+        "movement": "new"
       },
       {
         "rank": 11,
@@ -681,21 +682,24 @@
       },
       {
         "rank": 13,
-        "name": "Bo Nickal",
+        "name": "Israel Adesanya",
         "isChamp": false,
-        "movement": "same"
+        "movement": "down",
+        "prevRank": 9
       },
       {
         "rank": 14,
-        "name": "Shara Magomedov",
+        "name": "Bo Nickal",
         "isChamp": false,
-        "movement": "same"
+        "movement": "down",
+        "prevRank": 13
       },
       {
         "rank": 15,
-        "name": "Jared Cannonier",
+        "name": "Shara Magomedov",
         "isChamp": false,
-        "movement": "same"
+        "movement": "down",
+        "prevRank": 14
       }
     ]
   },
@@ -1275,27 +1279,30 @@
       },
       {
         "rank": 12,
-        "name": "Macy Chiasson",
+        "name": "Nora Cornolle",
         "isChamp": false,
-        "movement": "same"
+        "movement": "up",
+        "prevRank": 13
       },
       {
         "rank": 13,
-        "name": "Nora Cornolle",
+        "name": "Alice Pereira",
         "isChamp": false,
-        "movement": "same"
+        "movement": "up",
+        "prevRank": 14
       },
       {
         "rank": 14,
-        "name": "Alice Pereira",
+        "name": "Chelsea Chandler",
         "isChamp": false,
-        "movement": "same"
+        "movement": "up",
+        "prevRank": 15
       },
       {
         "rank": 15,
-        "name": "Chelsea Chandler",
+        "name": "Melissa Croden",
         "isChamp": false,
-        "movement": "same"
+        "movement": "new"
       }
     ]
   }
