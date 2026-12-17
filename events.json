@@ -16921,17 +16921,6 @@
         "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-03/SUTHERLAND_LOUIE_L_03-21.png"
       },
       {
-        "a": "Gilbert Urbina",
-        "b": "Robert Valentin",
-        "weight": "Middleweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "slot": "",
-        "imgA": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-02/URBINA_GILBERT_L_02-03.png",
-        "imgB": ""
-      },
-      {
         "a": "Steven Asplund",
         "b": "Gokhan Saricam",
         "weight": "Heavyweight",
@@ -16941,20 +16930,23 @@
         "slot": "",
         "imgA": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-03/ASPLUND_STEVE_R_03-14.png",
         "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-04/SARICAM_GOKHAN_R_04-18.png"
+      }
+    ],
+    "earlyPrelims": [],
+    "droppedFights": [
+      {
+        "a": "Gilbert Urbina",
+        "b": "Robert Valentin",
+        "reason": "removed from the card",
+        "droppedAt": "2026-12-17T14:46:55.664Z"
       },
       {
         "a": "Sam Hughes",
         "b": "Karolina Kowalkiewicz",
-        "weight": "Women's Strawweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": true,
-        "slot": "",
-        "imgA": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-02/HUGHES_SAM_L_02-24.png?itok=g_WvjE_Z",
-        "imgB": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-11/KOWALKIEWICZ_KAROLINA_L_11-09.png?itok=JK5FHctD"
+        "reason": "removed from the card",
+        "droppedAt": "2026-12-17T14:46:55.665Z"
       }
-    ],
-    "earlyPrelims": []
+    ]
   },
   {
     "id": "ufc-fight-night-bonfim-vs-brady",
