@@ -11519,7 +11519,7 @@
     "ranking": "#6",
     "record": {
       "wins": 15,
-      "losses": 3,
+      "losses": 2,
       "draws": 0
     },
     "height": "5'5\"",
@@ -21946,14 +21946,14 @@
         "opponent": "Anthony Hernandez",
         "result": "W",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Aug. 22, 2026",
+        "event": "UFC Fight Night: Hernandez vs. Rodrigues",
         "round": 5,
         "time": "5:00"
       },
       {
         "opponent": "Brunno Ferreira",
         "result": "W",
-        "method": "KO/TKO",
+        "method": "KO (punch)",
         "event": "UFC 326",
         "round": 1,
         "time": "1:47"
@@ -21969,7 +21969,7 @@
       {
         "opponent": "Jack Hermansson",
         "result": "W",
-        "method": "KO/TKO",
+        "method": "KO (punch)",
         "event": "UFC 317",
         "round": 1,
         "time": "4:21"
@@ -21977,10 +21977,50 @@
       {
         "opponent": "Jared Cannonier",
         "result": "L",
-        "method": "KO/TKO",
-        "event": "UFC Fight Night: Feb. 15, 2025",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Cannonier vs. Rodrigues",
         "round": 4,
         "time": "0:21"
+      },
+      {
+        "opponent": "Christian Leroy Duncan",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 304",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Brad Tavares",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Hermansson vs. Pyfer",
+        "round": 3,
+        "time": "0:55"
+      },
+      {
+        "opponent": "Denis Tiuliulin",
+        "result": "W",
+        "method": "KO (elbows)",
+        "event": "UFC 292",
+        "round": 1,
+        "time": "1:43"
+      },
+      {
+        "opponent": "Brunno Ferreira",
+        "result": "L",
+        "method": "KO (punch)",
+        "event": "UFC 283",
+        "round": 1,
+        "time": "4:13"
+      },
+      {
+        "opponent": "Chidi Njokuani",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC Fight Night: Sandhagen vs. Song",
+        "round": 2,
+        "time": "1:27"
       }
     ],
     "nickname": "Robocop",
@@ -53033,7 +53073,7 @@
     "bio": "Jéssica \"Bate Estaca\" Andrade is a Brazilian professional mixed martial artist in the UFC flyweight division, and the former UFC strawweight champion. Get the latest UFC breaking news, fight night results, MMA records and stats, highlights, photos, videos and more.",
     "last5": [
       {
-        "opponent": "Loopy Godinez",
+        "opponent": "Loopy Godínez",
         "result": "L",
         "method": "Decision (unanimous)",
         "event": "UFC 319",
@@ -53043,16 +53083,16 @@
       {
         "opponent": "Jasmine Jasudavicius",
         "result": "L",
-        "method": "Submission",
+        "method": "Submission (rear-naked choke)",
         "event": "UFC 315",
         "round": 1,
         "time": "2:40"
       },
       {
-        "opponent": "Natalia Silva",
+        "opponent": "Natália Silva (fighter)",
         "result": "L",
         "method": "Decision (unanimous)",
-        "event": "UFC Fight Night: Sep. 7, 2024",
+        "event": "UFC Fight Night: Burns vs. Brady",
         "round": 3,
         "time": "5:00"
       },
@@ -53067,10 +53107,50 @@
       {
         "opponent": "Mackenzie Dern",
         "result": "W",
-        "method": "KO/TKO",
+        "method": "TKO (punches)",
         "event": "UFC 295",
         "round": 2,
         "time": "3:15"
+      },
+      {
+        "opponent": "Tatiana Suarez",
+        "result": "L",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC on ESPN: Sandhagen vs. Font",
+        "round": 2,
+        "time": "1:31"
+      },
+      {
+        "opponent": "Yan Xiaonan",
+        "result": "L",
+        "method": "KO (punches)",
+        "event": "UFC 288",
+        "round": 1,
+        "time": "2:20"
+      },
+      {
+        "opponent": "Erin Blanchfield",
+        "result": "L",
+        "method": "Submission (rear-naked choke)",
+        "event": "UFC Fight Night: Andrade vs. Blanchfield",
+        "round": 2,
+        "time": "1:37"
+      },
+      {
+        "opponent": "Lauren Murphy",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 283",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Amanda Lemos",
+        "result": "W",
+        "method": "Submission (arm-triangle choke)",
+        "event": "UFC Fight Night: Lemos vs. Andrade",
+        "round": 1,
+        "time": "3:13"
       }
     ],
     "stats": {
@@ -55469,9 +55549,9 @@
     "id": "tina-black",
     "name": "Tina Black",
     "record": {
-      "wins": 17,
+      "wins": 26,
       "losses": 4,
-      "draws": 0
+      "draws": 1
     },
     "last5": [
       {
@@ -59769,5 +59849,96 @@
       }
     ],
     "nickname": "Platinum"
+  },
+  {
+    "id": "damian-piwowarczyk",
+    "name": "Damian Piwowarczyk",
+    "record": {
+      "wins": 12,
+      "losses": 4,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Emilio Quissua",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "Dana White's Contender Series season 10#Week 7 – September 22",
+        "round": 1,
+        "time": "4:55"
+      },
+      {
+        "opponent": "Sergiusz Zając",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "2026 in Konfrontacja Sztuk Walki#XTB KSW 116: Bartosiński vs. Fleminas",
+        "round": 2,
+        "time": "1:22"
+      },
+      {
+        "opponent": "Cedric Lushima",
+        "result": "W",
+        "method": "Submission (guillotine choke)",
+        "event": "2025 in Konfrontacja Sztuk Walki#XTB KSW 107: De Fries vs. Wrzosek",
+        "round": 1,
+        "time": "2:05"
+      },
+      {
+        "opponent": "Bartosz Szewczyk",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "2025 in Konfrontacja Sztuk Walki#XTB KSW 103: Brichta vs. Charzewski",
+        "round": 1,
+        "time": "3:10"
+      },
+      {
+        "opponent": "Marcin Wójcik",
+        "result": "L",
+        "method": "Submission (rear-naked choke)",
+        "event": "2024 in Konfrontacja Sztuk Walki#XTB KSW 98: Paczuski vs. Zerhouni",
+        "round": 1,
+        "time": "2:46"
+      },
+      {
+        "opponent": "Rafał Haratyk",
+        "result": "L",
+        "method": "Decision (split)",
+        "event": "rowspan=2|2024 in Konfrontacja Sztuk Walki#XTB KSW Epic: Khalidov vs. Adamek",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Kleber Raimundo Silva",
+        "result": "W",
+        "method": "KO (punch to the body)",
+        "event": "1",
+        "round": 0,
+        "time": ""
+      },
+      {
+        "opponent": "Łukasz Sudolski",
+        "result": "W",
+        "method": "KO (punch)",
+        "event": "2023 in Konfrontacja Sztuk Walki#KSW 86: Wikłacz vs. Przybysz 4",
+        "round": 1,
+        "time": "3:38"
+      },
+      {
+        "opponent": "Bartłomiej Gładkowicz",
+        "result": "W",
+        "method": "TKO (elbows and punches)",
+        "event": "2023 in Konfrontacja Sztuk Walki#KSW 80: Ruchała vs. Eskiev",
+        "round": 1,
+        "time": "2:39"
+      },
+      {
+        "opponent": "Bogdan Gnidko",
+        "result": "L",
+        "method": "KO (punch)",
+        "event": "2022 in Konfrontacja Sztuk Walki#KSW 73: Wrzosek vs. Sarara",
+        "round": 1,
+        "time": "0:05"
+      }
+    ]
   }
 ]
