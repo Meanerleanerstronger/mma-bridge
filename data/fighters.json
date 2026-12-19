@@ -59998,6 +59998,93 @@
       "tdDef": "75%",
       "subAvg": "0.3"
     },
-    "statsSyncedAt": "2026-12-18T15:38:30.944Z"
+    "statsSyncedAt": "2026-12-18T15:38:30.944Z",
+    "record": {
+      "wins": 26,
+      "losses": 15,
+      "draws": 0
+    },
+    "last5": [
+      {
+        "opponent": "Loopy Godínez",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC 319",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Jasmine Jasudavicius",
+        "result": "L",
+        "method": "Submission (rear-naked choke)",
+        "event": "UFC 315",
+        "round": 1,
+        "time": "2:40"
+      },
+      {
+        "opponent": "Natália Silva (fighter)",
+        "result": "L",
+        "method": "Decision (unanimous)",
+        "event": "UFC Fight Night: Burns vs. Brady",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Marina Rodriguez",
+        "result": "W",
+        "method": "Decision (split)",
+        "event": "UFC 300",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Mackenzie Dern",
+        "result": "W",
+        "method": "TKO (punches)",
+        "event": "UFC 295",
+        "round": 2,
+        "time": "3:15"
+      },
+      {
+        "opponent": "Tatiana Suarez",
+        "result": "L",
+        "method": "Submission (guillotine choke)",
+        "event": "UFC on ESPN: Sandhagen vs. Font",
+        "round": 2,
+        "time": "1:31"
+      },
+      {
+        "opponent": "Yan Xiaonan",
+        "result": "L",
+        "method": "KO (punches)",
+        "event": "UFC 288",
+        "round": 1,
+        "time": "2:20"
+      },
+      {
+        "opponent": "Erin Blanchfield",
+        "result": "L",
+        "method": "Submission (rear-naked choke)",
+        "event": "UFC Fight Night: Andrade vs. Blanchfield",
+        "round": 2,
+        "time": "1:37"
+      },
+      {
+        "opponent": "Lauren Murphy",
+        "result": "W",
+        "method": "Decision (unanimous)",
+        "event": "UFC 283",
+        "round": 3,
+        "time": "5:00"
+      },
+      {
+        "opponent": "Amanda Lemos",
+        "result": "W",
+        "method": "Submission (arm-triangle choke)",
+        "event": "UFC Fight Night: Lemos vs. Andrade",
+        "round": 1,
+        "time": "3:13"
+      }
+    ]
   }
 ]
