@@ -26,6 +26,7 @@ import {
   renderCard, taleOfTapeHtml, dreamMatchupHtml, picksLockHtml,
   pickSplitHtml, upsetHtml, onThisDayHtml,
 } from './social-cards.js';
+import { withUtm } from './social-shared.js';
 
 const __dirname     = path.dirname(fileURLToPath(import.meta.url));
 const OUT_DIR       = path.join(__dirname, '..', 'social');
@@ -220,7 +221,7 @@ async function buildTaleOfTape(page) {
     rows,
   });
   const rawPath = await render(page, html, 'tale');
-  const pickUrl = `${SITE_URL}/picks.html?id=${ev.id}`;
+  const pickUrl = withUtm(`${SITE_URL}/picks.html?id=${ev.id}`, 'tale_of_tape');
   const caption = withSourceLine(
     `Tale of the tape: ${A.name} vs. ${B.name}, ${ev.name}. ${lastName(A.name)} lands ${A.stats.slpm} significant strikes per minute, ${lastName(B.name)} lands ${B.stats.slpm}. Who has the edge? Make your pick: ${pickUrl}`,
     'Stats from the fighter profiles on MMA Bridge.');
@@ -243,7 +244,7 @@ async function buildPicksLock(page) {
   const label = lockLabel(ev.start_time);
   const html = await picksLockHtml({ eventName: ev.name, matchup, lockLabel: label, poster: ev.poster, pickCountLine });
   const rawPath = await render(page, html, 'lock');
-  const pickUrl = `${SITE_URL}/picks.html?id=${ev.id}`;
+  const pickUrl = withUtm(`${SITE_URL}/picks.html?id=${ev.id}`, 'picks_lock');
   const caption = withSourceLine(
     `Last call. Picks for ${ev.name} lock ${label}. Get yours in before the first bell: ${pickUrl}`,
     "From the pick'em on MMA Bridge.");
@@ -270,7 +271,7 @@ async function buildPickSplit(page) {
   });
   const rawPath = await render(page, html, 'split');
   const [fav, favPct, dog] = pa >= pb ? [a, pa, b] : [b, pb, a];
-  const pickUrl = `${SITE_URL}/picks.html?id=${ev.id}`;
+  const pickUrl = withUtm(`${SITE_URL}/picks.html?id=${ev.id}`, 'pick_split');
   const caption = withSourceLine(
     `${favPct}% of MMA Bridge is taking ${fav} over ${dog} at ${ev.name}. Agree with the crowd or fade it? ${pickUrl}`,
     "Community picks from the pick'em on MMA Bridge.");
@@ -313,7 +314,7 @@ async function buildUpset(page) {
     }
   }
   const caption = withSourceLine(
-    `Only ${p}% of MMA Bridge picked ${fight.winner} to beat ${loser} at ${ev.name}.${verdict} Think you can call the next one? ${SITE_URL}/events.html`,
+    `Only ${p}% of MMA Bridge picked ${fight.winner} to beat ${loser} at ${ev.name}.${verdict} Think you can call the next one? ${withUtm(`${SITE_URL}/events.html`, 'upset')}`,
     "Community picks from the pick'em on MMA Bridge.");
   return [{ rawPath, caption, ref: ev.id }];
 }
@@ -423,7 +424,7 @@ async function buildOnThisDay(page) {
   const rawPath = await render(page, html, 'otd');
   const how = fight.method ? ` by ${methodLabel(fight)}` : '';
   const caption = withSourceLine(
-    `On this day in ${evYear}: ${fight.winner} def. ${loser}${how} in the main event of ${ev.name}. Full results: ${SITE_URL}/event-review.html?id=${ev.id}`,
+    `On this day in ${evYear}: ${fight.winner} def. ${loser}${how} in the main event of ${ev.name}. Full results: ${withUtm(`${SITE_URL}/event-review.html?id=${ev.id}`, 'on_this_day')}`,
     'From the event archive on MMA Bridge.');
   return [{ rawPath, caption, ref: ev.id }];
 }

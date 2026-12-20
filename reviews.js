@@ -57,7 +57,10 @@ const CARD_PLACEHOLDER_GRADIENTS = [
 function buildCard(ev, type) {
   const eventId  = getEventId(ev);
   const name     = ev.name || ev.eventName || 'Unnamed Event';
-  const poster   = ev.poster || '';
+  // Card thumbnails use the lg CDN variant (~150KB) instead of xl_2x
+  // (~1MB, 4000px): the huge files lazy-load slowly and dark posters
+  // (e.g. Adesanya vs. Pyfer, Seattle) render as black cards.
+  const poster   = (ev.poster || '').replace('background_image_xl_2x', 'background_image_lg');
   const matchup  = getMainEvent(ev);
   const isPPV    = type === 'ppv';
 
@@ -66,7 +69,8 @@ function buildCard(ev, type) {
 
   // Per-image object-position overrides for posters with awkward crops
   const posterPositions = {
-    'https://dmxg5wxfqgb4u.cloudfront.net/styles/background_image_xl_2x/s3/2026-03/040426-ufc-fight-night-moicano-vs-duncan-EVENT-ART.jpg': 'center 12%',
+    'https://dmxg5wxfqgb4u.cloudfront.net/styles/background_image_lg/s3/2026-03/040426-ufc-fight-night-moicano-vs-duncan-EVENT-ART.jpg': 'center 12%',
+    'https://dmxg5wxfqgb4u.cloudfront.net/styles/background_image_lg/s3/2026-02/032826-ufc-fight-night-adesanyva-vs-pyfer-EVENT-ART.jpg': 'center 18%',
   };
   const objPos = poster ? (posterPositions[poster] || 'top center') : '';
   const placeholderGrad = CARD_PLACEHOLDER_GRADIENTS[Math.floor(Math.random() * CARD_PLACEHOLDER_GRADIENTS.length)];
