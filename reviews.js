@@ -290,10 +290,13 @@ rvSearch.addEventListener('input', () => {
   searchGrid.innerHTML = '';
   searchEmpty.style.display = 'none';
 
-  const filtered = allEvents.filter(ev =>
-    isPastEvent(ev) &&
-    (ev.name || ev.eventName || '').toLowerCase().includes(q)
-  );
+  const filtered = allEvents.filter(ev => {
+    if (!isPastEvent(ev)) return false;
+    const fighters = [...(ev.mainCard||[]), ...(ev.prelims||[]), ...(ev.earlyPrelims||[])]
+      .flatMap(f => [f.a, f.b]).join(' ');
+    const hay = `${ev.name || ev.eventName || ''} ${ev.id || ''} ${getMainEvent(ev)} ${fighters}`.toLowerCase();
+    return q.split(/\s+/).every(w => hay.includes(w));
+  });
 
   searchLabel.textContent = filtered.length
     ? `${filtered.length} result${filtered.length !== 1 ? 's' : ''} for "${q}"`
@@ -376,6 +379,7 @@ if (scrollFN)  scrollFN.innerHTML  = skeletonCards(4);
     applySortRow(scrollFN,  fnCount,  fnPast,  'fn',  'latest', null);
 
     // Hide a row section entirely if empty
+    if (rvSearch && rvSearch.value.trim()) rvSearch.dispatchEvent(new Event('input'));
     if (!ppvPast.length) document.getElementById('rowPPV').style.display = 'none';
     if (!fnPast.length)  document.getElementById('rowFN').style.display = 'none';
 

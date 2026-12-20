@@ -190,7 +190,7 @@ async function espnWindow(fromDate, toDate) {
 async function fetchAllESPN() {
   const now   = new Date();
   const chunks = [];
-  for (let i = -1; i <= 5; i += 2) {
+  for (let i = -13; i <= 5; i += 2) { // 13mo lookback: backfills any past event missed in-window (e.g. UFC Vegas Mar 14 2026)
     const from = new Date(now);
     from.setMonth(from.getMonth() + i);
     const to = new Date(now);
