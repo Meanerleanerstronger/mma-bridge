@@ -1168,6 +1168,19 @@ function renderPage(ev, community, extra = {}) {
       const twImg = document.querySelector('meta[name="twitter:image"]');
       if (twImg) twImg.content = ev.poster;
     }
+    // Per-event description + canonical/og:url so shared links carry the
+    // event, not the generic review-page copy.
+    if (ev.name) {
+      const desc = `Rate ${ev.name} on MMA Bridge, the Letterboxd for MMA. Community ratings, fight picks, and Fight of the Night votes.`;
+      const setMeta = (sel, val) => { const m = document.querySelector(sel); if (m) m.content = val; };
+      setMeta('meta[name="description"]', desc);
+      setMeta('meta[property="og:description"]', desc);
+      setMeta('meta[name="twitter:description"]', desc);
+      const pageUrl = `https://mmabridge.com/event-review.html?id=${encodeURIComponent(eventId)}`;
+      setMeta('meta[property="og:url"]', pageUrl);
+      const canon = document.querySelector('link[rel="canonical"]');
+      if (canon) canon.href = pageUrl;
+    }
 
     updateCommBadge(community);
     renderPage(ev, community, {

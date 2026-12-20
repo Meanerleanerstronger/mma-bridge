@@ -34,7 +34,7 @@ import puppeteer from 'puppeteer';
 import sharp   from 'sharp';
 import { fileURLToPath } from 'url';
 import { DATA_TYPES, buildDataPost, buildFillerPosts, lastName } from './social-data-posts.js';
-import { cleanCaption, dedupeKey, isEligible } from './social-shared.js';
+import { cleanCaption, dedupeKey, isEligible, withUtm } from './social-shared.js';
 
 // Autopost has 5 slots a day (social-autopost.yml). When fewer than this
 // many new, postable items come out of a run, top up with evergreen filler
@@ -189,7 +189,7 @@ async function buildEventCountdownPost(page) {
   const days = ev.isoDate ? daysUntil(ev.isoDate) : null;
   const whenPhrase = days === null ? '' : days <= 0 ? 'is TODAY' : days === 1 ? 'is tomorrow' : `is in ${days} days`;
   const matchup = main ? `${lastName(main.a)} vs. ${lastName(main.b)}` : (ev.name || '');
-  const pickUrl = `${SITE_URL}/picks.html?id=${ev.id}`;
+  const pickUrl = withUtm(`${SITE_URL}/picks.html?id=${ev.id}`, 'event_countdown');
   const caption = withSourceLine(`${matchup} ${whenPhrase}. Make your picks: ${pickUrl}`, `Screenshot from the ${ev.name} event page on MMA Bridge.`);
 
   return [{ rawPath, caption, ref: `${ev.id}@${days}`, days }];
@@ -224,7 +224,7 @@ async function buildEventRecapPost(page) {
     const loser = main.winner === main.a ? main.b : main.a;
     resultPhrase = `. ${lastName(main.winner)} def. ${lastName(loser)}`;
   }
-  const reviewUrl = `${SITE_URL}/event-review.html?id=${ev.id}`;
+  const reviewUrl = withUtm(`${SITE_URL}/event-review.html?id=${ev.id}`, 'event_recap');
   const caption = withSourceLine(`Relive ${ev.name}${resultPhrase}. Full card recap and community ratings: ${reviewUrl}`, `Screenshot from the ${ev.name} event review on MMA Bridge.`);
 
   return [{ rawPath, caption, ref: ev.id }];

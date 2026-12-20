@@ -31,3 +31,10 @@ export function isEligible(post, now = Date.now()) {
   if (post.type === 'event_countdown' && post.days !== undefined) return COUNTDOWN_DAYS.includes(post.days);
   return true;
 }
+
+// Tag caption deep links so site analytics can attribute visits to the
+// exact post type that sent them (utm_campaign = post type).
+export function withUtm(url, campaign) {
+  const sep = url.includes('?') ? '&' : '?';
+  return `${url}${sep}utm_source=instagram&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;
+}
