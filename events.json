@@ -9492,191 +9492,6 @@
     "prelims_time": "2026-03-08T01:00:00Z"
   },
   {
-    "id": "ufc-fight-night-emmett-vs-vallejos",
-    "name": "UFC Fight Night: Emmett vs. Vallejos",
-    "type": "FIGHT NIGHT",
-    "date": "Sat, Mar 14, 2026",
-    "isoDate": "2026-03-14",
-    "location": "Las Vegas, NV",
-    "venue": "Meta Apex",
-    "poster": "https://dmxg5wxfqgb4u.cloudfront.net/styles/background_image_xl_2x/s3/2026-02/031426-ufc-fight-night-emmett-vs-vallejos-EVENT-ART.jpg",
-    "status": "completed",
-    "mainCard": [
-      {
-        "a": "Josh Emmett",
-        "b": "Kevin Vallejos",
-        "weight": "Featherweight",
-        "rounds": "5 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "slot": "main",
-        "winner": "Kevin Vallejos",
-        "method": "TKO",
-        "round": 1,
-        "time": "3:33"
-      },
-      {
-        "a": "Amanda Lemos",
-        "b": "Gillian Robertson",
-        "weight": "Women's Strawweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "slot": "comain",
-        "winner": "Gillian Robertson",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Andre Fili",
-        "b": "Jose Miguel Delgado",
-        "weight": "Featherweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Jose Miguel Delgado",
-        "method": "SD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Marwan Rahiki",
-        "b": "Harry Hardwick",
-        "weight": "Featherweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Marwan Rahiki",
-        "method": "TKO",
-        "round": 2,
-        "time": "5:00"
-      },
-      {
-        "a": "Ion Cutelaba",
-        "b": "Oumar Sy",
-        "weight": "Light Heavyweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Ion Cutelaba",
-        "method": "SUB",
-        "round": 1,
-        "time": "4:24"
-      },
-      {
-        "a": "Charles Johnson",
-        "b": "Bruno Gustavo da Silva",
-        "weight": "Flyweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Charles Johnson",
-        "method": "SD",
-        "round": 3,
-        "time": "5:00"
-      }
-    ],
-    "prelims": [
-      {
-        "a": "Myktybek Orolbai",
-        "b": "Chris Curtis",
-        "weight": "Welterweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Myktybek Orolbai",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Vitor Petrino",
-        "b": "Steven Asplund",
-        "weight": "Heavyweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Vitor Petrino",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Elijah Smith",
-        "b": "SuYoung You",
-        "weight": "Bantamweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Elijah Smith",
-        "method": "SUB",
-        "round": 2,
-        "time": "1:04"
-      },
-      {
-        "a": "Manoel Sousa",
-        "b": "Bolaji Oki",
-        "weight": "Lightweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Manoel Sousa",
-        "method": "KO",
-        "round": 3,
-        "time": "4:12"
-      },
-      {
-        "a": "Eryk Anders",
-        "b": "Brad Tavares",
-        "weight": "Middleweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Eryk Anders",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Bia Mesquita",
-        "b": "Montserrat Rendon",
-        "weight": "Women's Bantamweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Bia Mesquita",
-        "method": "SUB",
-        "round": 1,
-        "time": "2:07"
-      },
-      {
-        "a": "Hecher Sosa",
-        "b": "Luan Lacerda",
-        "weight": "Bantamweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Hecher Sosa",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      },
-      {
-        "a": "Piera Rodriguez",
-        "b": "Sam Hughes",
-        "weight": "Women's Strawweight",
-        "rounds": "3 Rds",
-        "titleFight": false,
-        "ranked": false,
-        "winner": "Piera Rodriguez",
-        "method": "UD",
-        "round": 3,
-        "time": "5:00"
-      }
-    ]
-  },
-  {
     "id": "ufc-fight-night-evloev-vs-murphy",
     "name": "UFC Fight Night: Evloev vs. Murphy",
     "type": "FIGHT NIGHT",
@@ -16335,7 +16150,7 @@
   },
   {
     "id": "ufc-fight-night-qatar",
-    "name": "UFC Fight Night: Procházka vs. Stirling",
+    "name": "UFC Fight Night: Qatar",
     "type": "FIGHT NIGHT",
     "date": "Sat, Nov 21, 2026",
     "isoDate": "2026-11-21",
@@ -17684,8 +17499,8 @@
         "titleFight": false,
         "ranked": false,
         "slot": "",
-        "imgA": "",
-        "imgB": ""
+        "imgA": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-02/OLEKSIEJCZUK_MICHAL_L_02-07.png",
+        "imgB": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-10/LUQUE_VICENTE_L_10-11.png"
       }
     ]
   },
