@@ -162,7 +162,7 @@
       cardsEl.innerHTML = `
         <div class="results-empty" style="grid-column:1/-1">
           <div class="results-empty-title">No results for "${esc(q)}"</div>
-          <div class="results-empty-sub">Try a fighter nickname, weight class, or country. Or <a href="lucas.html" style="color:#f2600f;">ask Lucas</a>.</div>
+          <div class="results-empty-sub">Try a fighter nickname, weight class, or country.</div>
         </div>`;
       return;
     }

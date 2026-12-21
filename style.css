@@ -3412,12 +3412,6 @@ body.light-mode .rv-skel-poster,
 body.light-mode .rv-skel-line { background: linear-gradient(90deg, #ddd 25%, #e8e8e8 50%, #ddd 75%) !important; }
 body.light-mode .rv-skel-info { background: #ebebeb !important; }
 
-/* ── Lucas Bot page ── */
-body.light-mode .lucas-page { background: transparent; }
-body.light-mode .lucas-identity { background: #fff !important; border-color: rgba(180,130,10,0.15) !important; box-shadow: 0 0 20px rgba(0,0,0,0.06) !important; }
-body.light-mode .lucas-name { color: #111; }
-body.light-mode .lucas-bio { color: rgba(0,0,0,0.55); }
-body.light-mode .lucas-stats { background: rgba(0,0,0,0.06); }
 body.light-mode .lstat { background: #f0f0f3 !important; }
 body.light-mode .lstat:hover { background: rgba(180,130,10,0.06) !important; }
 body.light-mode .lstat-n { color: #c24a08; }
@@ -3425,17 +3419,12 @@ body.light-mode .lstat-l { color: rgba(0,0,0,0.4); }
 body.light-mode .sidebar-label { color: rgba(0,0,0,0.3); }
 body.light-mode .qchip { background: #fff !important; border-color: rgba(0,0,0,0.08) !important; color: rgba(0,0,0,0.6) !important; }
 body.light-mode .qchip:hover { border-color: rgba(180,130,10,0.25) !important; color: #111 !important; background: rgba(180,130,10,0.05) !important; }
-body.light-mode .chat-box { background: #fff !important; border-color: rgba(0,0,0,0.08) !important; box-shadow: 0 4px 24px rgba(0,0,0,0.08) !important; }
-body.light-mode .chat-topbar { background: #f5f5f8 !important; border-bottom-color: rgba(0,0,0,0.07) !important; }
 body.light-mode .topbar-title { color: rgba(0,0,0,0.45) !important; }
 body.light-mode .messages { background: #fafafa !important; }
 body.light-mode .messages::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.1); }
 body.light-mode .msg-row:not(.user) .msg-bub { background: #ebebef !important; border-color: rgba(0,0,0,0.07) !important; color: #111 !important; }
 body.light-mode .typing-bub { background: #ebebef !important; border-color: rgba(0,0,0,0.07) !important; }
 body.light-mode .input-area { background: #f5f5f8 !important; border-top-color: rgba(0,0,0,0.07) !important; }
-body.light-mode .chat-input { background: #ececf0 !important; border-color: rgba(0,0,0,0.09) !important; color: #111 !important; }
-body.light-mode .chat-input::placeholder { color: rgba(0,0,0,0.28) !important; }
-body.light-mode .chat-input:focus { border-color: rgba(180,130,10,0.4) !important; }
 body.light-mode .clear-btn { border-color: rgba(0,0,0,0.1) !important; color: rgba(0,0,0,0.4) !important; }
 body.light-mode .clear-btn:hover { border-color: #c0392b !important; color: #c0392b !important; }
 
@@ -4493,19 +4482,6 @@ body.light-mode #cursor-glow { display: none; }
   font-family: 'Inter', sans-serif; font-size: 0.8rem;
   color: rgba(255,255,255,0.3); text-align: center;
 }
-.sd-ask-lucas {
-  padding: 10px 14px;
-  border-top: 1px solid rgba(255,255,255,0.05);
-  font-family: 'Inter', sans-serif; font-size: 0.72rem;
-  color: rgba(255,255,255,0.25);
-  display: flex; align-items: center; gap: 6px;
-}
-.sd-ask-lucas a {
-  display: inline-flex; align-items: center; gap: 4px;
-  color: rgba(242, 96, 15,0.7); text-decoration: none; font-weight: 600;
-  transition: color 0.15s;
-}
-.sd-ask-lucas a:hover { color: #f2600f; }
 /* Shared small chevron for "→"-style link affordances — was a bare
    unicode arrow character in several spots (this footer link, the page-
    shortcut rows above it, the news-result subline); one real SVG icon
@@ -10795,25 +10771,6 @@ button:active, [role="button"]:active, .lb-tab:active, .pk-seg-btn:active,
 }
 
 /* ── Group wall (leaderboard my-group tab) ── */
-.lb-lucas-recap {
-  display: flex; align-items: flex-start; gap: 12px;
-  background: rgba(242, 96, 15,0.05); border: 1px solid rgba(242, 96, 15,0.18);
-  border-radius: 12px; padding: 14px 16px; margin-top: 20px;
-}
-.lb-lucas-recap-icon {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
-  background: rgba(242, 96, 15,0.15); color: #f2600f;
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 0.85rem;
-}
-.lb-lucas-recap-label {
-  font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.68rem;
-  letter-spacing: 0.1em; text-transform: uppercase; color: rgba(242, 96, 15,0.7);
-  margin-bottom: 3px;
-}
-.lb-lucas-recap-text { font-family: 'Inter', sans-serif; font-size: 0.88rem; color: rgba(255,255,255,0.75); line-height: 1.5; }
-body.light-mode .lb-lucas-recap { background: rgba(180,130,10,0.04); border-color: rgba(180,130,10,0.25); }
-body.light-mode .lb-lucas-recap-text { color: rgba(0,0,0,0.65); }
 
 .lb-wall-wrap { margin-top: 24px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 18px; }
 .lb-wall-title { font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.22); margin-bottom: 12px; }
@@ -12566,130 +12523,6 @@ body.light-mode .pk-seg-btn.active.pk-seg-dec { background: rgba(180,130,10,0.08
 /* ── General clickable links light mode gold hover ── */
 body.light-mode a[href]:not(.btn):not(.nav-link):not(.mbn-item):hover { color: #c24a08; }
 
-/* ══════════════════════════════════════════════
-   LUCAS NUDGE — floating bubble near chat widget
-══════════════════════════════════════════════ */
-/* Speech bubble positioned directly above the Lucas chat button */
-.lnx-wrap {
-  position: fixed;
-  bottom: 90px;
-  right: 28px;
-  z-index: 1100;
-  width: 196px;
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(8px) scale(0.97);
-  transition: opacity 0.3s cubic-bezier(.22,1,.36,1), transform 0.3s cubic-bezier(.22,1,.36,1);
-  user-select: none;
-  touch-action: none;
-}
-.lnx-wrap.lnx-visible {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateY(0) scale(1);
-  animation: lnxFloat 5s ease-in-out infinite;
-}
-.lnx-wrap.lnx-dragging { transition: none; cursor: grabbing; animation: none !important; }
-
-/* Main card container */
-.lnx-card {
-  position: relative;
-  background: rgba(6,6,10,0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(242, 96, 15,0.35);
-  border-radius: 14px;
-  padding: 12px 30px 12px 14px;
-  box-shadow:
-    0 0 0 1px rgba(242, 96, 15,0.07) inset,
-    0 4px 32px rgba(0,0,0,0.6),
-    0 0 24px rgba(242, 96, 15,0.08);
-  cursor: grab;
-}
-/* CSS speech bubble arrow pointing DOWN toward Lucas button */
-.lnx-card::after {
-  content: '';
-  position: absolute;
-  bottom: -9px;
-  right: 22px;
-  top: auto;
-  width: 0; height: 0;
-  border-left: 8px solid transparent;
-  border-right: 8px solid transparent;
-  border-top: 9px solid rgba(242, 96, 15,0.35);
-}
-.lnx-card::before {
-  content: '';
-  position: absolute;
-  bottom: -7px;
-  right: 23px;
-  top: auto;
-  z-index: 1;
-  width: 0; height: 0;
-  border-left: 7px solid transparent;
-  border-right: 7px solid transparent;
-  border-top: 8px solid rgba(6,6,10,0.92);
-}
-.lnx-card:active { cursor: grabbing; }
-
-/* Eyebrow label */
-.lnx-eyebrow {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.48rem;
-  font-weight: 900;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: rgba(242, 96, 15,0.5);
-  margin-bottom: 6px;
-}
-
-/* Main text */
-.lnx-text {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: rgba(255,255,255,0.72);
-  line-height: 1.45;
-  display: block;
-}
-
-/* Close button */
-.lnx-close {
-  position: absolute;
-  top: 8px;
-  right: 9px;
-  background: none;
-  border: none;
-  cursor: pointer;
-  color: rgba(255,255,255,0.2);
-  font-size: 0.6rem;
-  line-height: 1;
-  padding: 3px 5px;
-  border-radius: 4px;
-  transition: color 0.15s, background 0.15s;
-  pointer-events: auto;
-}
-.lnx-close:hover { color: rgba(255,255,255,0.6); background: rgba(255,255,255,0.07); }
-
-/* Float animation */
-@keyframes lnxFloat {
-  0%,100% { transform: translateY(0); }
-  50%      { transform: translateY(-4px); }
-}
-.lnx-wrap.lnx-visible.lnx-dragging { animation: none; }
-
-/* Light mode */
-body.light-mode .lnx-card {
-  background: rgba(255,255,252,0.95);
-  border-color: rgba(180,130,10,0.3);
-  box-shadow: 0 4px 28px rgba(0,0,0,0.15), 0 0 20px rgba(180,130,10,0.06);
-}
-body.light-mode .lnx-card::before { border-left-color: rgba(255,255,252,0.95); }
-body.light-mode .lnx-card::after  { border-left-color: rgba(180,130,10,0.3); }
-body.light-mode .lnx-text { color: rgba(0,0,0,0.65); }
-body.light-mode .lnx-eyebrow { color: rgba(160,110,0,0.55); }
-body.light-mode .lnx-close { color: rgba(0,0,0,0.2); }
-body.light-mode .lnx-close:hover { color: rgba(0,0,0,0.55); background: rgba(0,0,0,0.05); }
 
 /* ══════════════════════════════════════════════
    PICKS v9.3 — Perfect / Miss / DD visuals
@@ -12850,26 +12683,6 @@ body.light-mode .lnx-close:hover { color: rgba(0,0,0,0.55); background: rgba(0,0
   background: #0f1117;
   clip-path: polygon(50% 100%, 0% 0%, 100% 0%);
   border-bottom: 1px solid rgba(242, 96, 15,0.25);
-}
-.pk-score-hint-lucas {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-top: 10px;
-  padding: 6px 10px;
-  border-radius: 7px;
-  background: rgba(242, 96, 15,0.06);
-  border: 1px solid rgba(242, 96, 15,0.18);
-  color: rgba(242, 96, 15,0.7);
-  text-decoration: none;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.8rem;
-  font-weight: 600;
-  transition: background 0.15s;
-}
-.pk-score-hint-lucas:hover {
-  background: rgba(242, 96, 15,0.12);
-  color: #f2600f;
 }
 
 /* HIW modal — override for new scoring */
@@ -13491,11 +13304,8 @@ body.light-mode .fc-cmp-common-name { color: rgba(0,0,0,0.5); }
    carry information a static state doesn't already show (unlike the lock
    ticker's is-urgent pulse or a LIVE dot, which stay). Keep the color/
    highlight, drop the perpetual motion + the blur that rides along with
-   the Lucas nudge bubble specifically. */
+   decorative bubbles specifically. */
 @media (max-width: 640px) {
-  .lnx-wrap.lnx-visible { animation: none !important; }
-  .lnx-card { backdrop-filter: none !important; background: rgba(6,6,10,0.97) !important; }
-  body.light-mode .lnx-card { background: rgba(255,255,252,0.98) !important; }
   .pk-hype-thumb-idle { animation: none !important; }
   .pk-fotn-bar-picking { animation: none !important; }
   .pk-fotn-bar-badge-live { animation: none !important; opacity: 1 !important; }
@@ -13907,80 +13717,6 @@ html.ux-exiting * { pointer-events: none !important; }
   }
 }
 
-/* ======= LUCAS MOMENTS — rare special popup bubble ======= */
-.lm-bubble {
-  position: fixed;
-  bottom: 100px;
-  right: 28px;
-  width: 340px;
-  max-width: calc(100vw - 24px);
-  background: #14100c;
-  border: 1px solid rgba(242, 96, 15,.35);
-  border-radius: 20px;
-  padding: 18px 20px 20px;
-  box-shadow: 0 24px 64px rgba(0,0,0,.55), 0 0 0 1px rgba(242, 96, 15,.08), 0 0 40px rgba(242, 96, 15,.15);
-  z-index: 10000;
-  opacity: 0;
-  transform: translateY(24px) scale(.85) rotate(1.5deg);
-  transform-origin: bottom right;
-  transition: opacity .32s cubic-bezier(.2,.9,.3,1.4), transform .38s cubic-bezier(.2,.9,.3,1.4);
-  pointer-events: none;
-}
-.lm-bubble.lm-in {
-  opacity: 1;
-  transform: translateY(0) scale(1) rotate(0deg);
-  pointer-events: all;
-}
-.lm-bubble.lm-out {
-  opacity: 0;
-  transform: translateY(10px) scale(.92) rotate(-1deg);
-  transition: opacity .22s ease, transform .22s ease;
-}
-.lm-bubble-tail {
-  position: absolute; bottom: -9px; right: 34px;
-  width: 18px; height: 18px;
-  background: #14100c;
-  border-right: 1px solid rgba(242, 96, 15,.35);
-  border-bottom: 1px solid rgba(242, 96, 15,.35);
-  transform: rotate(45deg);
-}
-.lm-bubble-close {
-  position: absolute; top: 12px; right: 12px;
-  width: 24px; height: 24px; border-radius: 50%;
-  background: rgba(255,255,255,.06); border: none; cursor: pointer;
-  color: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center;
-  transition: background .15s, color .15s;
-}
-.lm-bubble-close:hover { background: rgba(255,255,255,.12); color: #fff; }
-.lm-bubble-head {
-  display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
-}
-.lm-bubble-av {
-  width: 30px; height: 30px; border-radius: 9px;
-  background: #f2600f; color: #14100c;
-  font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: .85rem;
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.lm-bubble-name {
-  font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: .8rem;
-  letter-spacing: .04em; color: #f2600f; text-transform: uppercase;
-}
-.lm-bubble-text {
-  font-family: 'Inter', sans-serif; font-size: .92rem; line-height: 1.5;
-  color: rgba(255,255,255,.85);
-}
-@media (max-width: 480px) {
-  .lm-bubble { right: 12px; left: 12px; width: auto; bottom: 92px; }
-  .lm-bubble-tail { right: 30px; }
-}
-body.light-mode .lm-bubble {
-  background: #fffaf5; border-color: rgba(242, 96, 15,.4);
-  box-shadow: 0 24px 64px rgba(0,0,0,.18), 0 0 40px rgba(242, 96, 15,.12);
-}
-body.light-mode .lm-bubble-tail { background: #fffaf5; }
-body.light-mode .lm-bubble-text { color: rgba(20,16,12,.82); }
-body.light-mode .lm-bubble-close { background: rgba(0,0,0,.05); color: rgba(0,0,0,.45); }
-body.light-mode .lm-bubble-close:hover { background: rgba(0,0,0,.1); color: #000; }
 
 /* ======= SITE NUDGES — picks-due / review-prompt popup ======= */
 .sn-bubble {

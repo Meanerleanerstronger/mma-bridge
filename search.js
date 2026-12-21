@@ -65,7 +65,6 @@
     { keywords: ['picks','upcoming events','fight card','events'], label: 'Upcoming Events & Picks', sub: 'Pick fight winners before they lock', href: 'events.html' },
     { keywords: ['leaderboard','standings','group','league','season'], label: 'Leaderboard', sub: 'Community + group season standings', href: 'leaderboard.html' },
     { keywords: ['review','reviews','past events','results','recap'], label: 'Event Reviews', sub: 'Rate and review past UFC events', href: 'reviews.html' },
-    { keywords: ['lucas','bot','ai','chat','ask','analyst'], label: 'Ask Lucas Bot', sub: 'Your AI MMA analyst — ask anything', href: 'lucas.html' },
     { keywords: ['profile','account','my stats','my picks'], label: 'My Profile', sub: 'Your picks, stats, and tier rank', href: 'profile.html' },
     { keywords: ['about','privacy','contact'], label: 'About MMA Bridge', sub: 'About the site + privacy policy', href: 'about.html' },
   ];
@@ -309,11 +308,6 @@
     card.querySelector('.sd-help-cta').addEventListener('mousedown', e => { e.preventDefault(); navigateTo(topic.cta.href); });
     drop.appendChild(card);
 
-    const askRow = document.createElement('div');
-    askRow.className = 'sd-ask-lucas';
-    askRow.innerHTML = `<span>Something else?</span> <a href="lucas.html">Ask Lucas <span class="sd-arrow-icon"></span></a>`;
-    askRow.addEventListener('mousedown', e => e.preventDefault());
-    drop.appendChild(askRow);
 
     drop.style.display = 'block';
     activeIdx = -1;
@@ -447,12 +441,6 @@
       });
     }
 
-    // "Ask Lucas" footer when there are results
-    const askRow = document.createElement('div');
-    askRow.className = 'sd-ask-lucas';
-    askRow.innerHTML = `<span>Not finding it?</span> <a href="lucas.html">Ask Lucas <span class="sd-arrow-icon"></span></a>`;
-    askRow.addEventListener('mousedown', e => e.preventDefault());
-    drop.appendChild(askRow);
 
     drop.style.display = 'block';
     activeIdx = -1;

@@ -134,3 +134,4 @@ ALTER TABLE profiles ADD COLUMN IF NOT EXISTS walkout_song_preview_url TEXT;
 - **Tiebreaker**: When two users are tied on accuracy, ranking is arbitrary
 - **Result verification**: No way to contest or audit incorrect result entries
 - **Mobile PWA install prompt**: manifest.json exists but no install nudge in UI
+

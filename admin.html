@@ -1064,7 +1064,6 @@
         <li><a href="events.html">Upcoming Events</a></li>
         <li><a href="pfp.html">Rankings</a></li>
         <li><a href="reviews.html">Review</a></li>
-        <li><a href="lucas.html">Lucas Bot</a></li>
         <li><a href="leaderboard.html">Leaderboard</a></li>
         <li><a href="about.html">About</a></li>
         <li></li>
@@ -1092,7 +1091,6 @@
       <a href="events.html">Upcoming Events</a>
       <a href="pfp.html">Rankings</a>
       <a href="reviews.html">Review</a>
-      <a href="lucas.html">Lucas Bot</a>
       <a href="leaderboard.html">Leaderboard</a>
       <a href="about.html">About</a>
     </nav>
@@ -1371,12 +1369,41 @@
       <!-- Tab: Analytics -->
       <div id="tab-analytics" class="admin-tab-content">
         <button class="btn-refresh" id="btn-refresh-analytics">↻ Refresh</button>
+        <div id="analytics-errors" style="display:none;margin:10px 0;padding:10px 14px;background:rgba(224,85,85,0.08);border:1px solid rgba(224,85,85,0.35);border-radius:8px;font-size:0.8rem;color:#e05555"></div>
+        <div style="display:flex;gap:8px;margin:12px 0" id="analytics-period">
+          <button class="btn-refresh" data-days="7">7d</button>
+          <button class="btn-refresh" data-days="30">30d</button>
+          <button class="btn-refresh" data-days="90">90d</button>
+        </div>
 
         <div class="analytics-grid" id="analytics-stats">
           <div class="stat-card"><div class="stat-value" id="stat-users">—</div><div class="stat-label">Total Users</div></div>
           <div class="stat-card"><div class="stat-value" id="stat-picks">—</div><div class="stat-label">Total Picks</div></div>
           <div class="stat-card"><div class="stat-value" id="stat-reviews">—</div><div class="stat-label">Reviews Written</div></div>
           <div class="stat-card"><div class="stat-value" id="stat-active">—</div><div class="stat-label">Active This Week</div></div>
+          <div class="stat-card"><div class="stat-value" id="stat-avg-rating">—</div><div class="stat-label">Avg Card Rating</div></div>
+          <div class="stat-card"><div class="stat-value" id="stat-subscribers">—</div><div class="stat-label">Email Subscribers</div></div>
+        </div>
+
+        <div class="analytics-two-col">
+          <div class="analytics-block">
+            <div class="analytics-block-title">Signups / day</div>
+            <div id="chart-signups"></div>
+          </div>
+          <div class="analytics-block">
+            <div class="analytics-block-title">Ratings / day</div>
+            <div id="chart-ratings"></div>
+          </div>
+        </div>
+        <div class="analytics-two-col">
+          <div class="analytics-block">
+            <div class="analytics-block-title">Picks / day</div>
+            <div id="chart-picks"></div>
+          </div>
+          <div class="analytics-block">
+            <div class="analytics-block-title">Top Rated Events</div>
+            <div id="analytics-top-events"><div class="admin-loading" style="padding:12px 0">Loading...</div></div>
+          </div>
         </div>
 
         <div class="analytics-two-col">
@@ -2815,6 +2842,28 @@
         _analyticsLoaded = true;
       });
 
+      // ── Analytics charts (plain divs, no chart lib) ───────
+      let _analyticsData = null, _analyticsDays = 30;
+      function renderBars(elId, series) {
+        const el = $(elId); if (!el) return;
+        const rows = (series || []).slice(-_analyticsDays);
+        if (!rows.length) { el.innerHTML = '<div class="admin-loading" style="padding:8px 0">No data yet</div>'; return; }
+        const max = Math.max(1, ...rows.map(r => r.count));
+        el.innerHTML = '<div style="display:flex;align-items:flex-end;gap:2px;height:90px;padding-top:8px">' +
+          rows.map(r => `<div title="${r.date}: ${r.count}" style="flex:1;min-width:2px;background:#f2600f;border-radius:2px 2px 0 0;height:${Math.max(3, Math.round(r.count / max * 100))}%"></div>`).join('') +
+          '</div>' +
+          `<div style="display:flex;justify-content:space-between;font-size:0.7rem;color:rgba(255,255,255,0.45);margin-top:6px"><span>${rows[0].date}</span><span>peak ${max}/day</span><span>${rows[rows.length-1].date}</span></div>`;
+      }
+      function renderAnalyticsCharts() {
+        if (!_analyticsData) return;
+        renderBars('chart-signups', _analyticsData.series?.signups);
+        renderBars('chart-ratings', _analyticsData.series?.ratings);
+        renderBars('chart-picks',   _analyticsData.series?.picks);
+      }
+      document.querySelectorAll('#analytics-period button').forEach(b => {
+        b.addEventListener('click', () => { _analyticsDays = +b.dataset.days; renderAnalyticsCharts(); });
+      });
+
       async function loadAnalytics() {
         ['stat-users','stat-picks','stat-reviews','stat-active'].forEach(id => { $(id).textContent = '…'; });
         $('analytics-recent-users').innerHTML = '<div class="admin-loading" style="padding:12px 0">Loading...</div>';
@@ -2824,11 +2873,34 @@
           const res = await fetch(`${API_BASE}/api/admin/analytics?token=${encodeURIComponent(token())}`);
           const data = await res.json();
           if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+          _analyticsData = data;
 
           $('stat-users').textContent   = data.total_users   ?? '—';
           $('stat-picks').textContent   = data.total_picks   ?? '—';
           $('stat-reviews').textContent = data.total_reviews ?? '—';
           $('stat-active').textContent  = data.active_week   ?? '—';
+          $('stat-avg-rating').textContent = data.avg_rating != null ? '★ ' + data.avg_rating : '—';
+          $('stat-subscribers').textContent = data.subscribers?.total ?? '—';
+
+          const errEl = $('analytics-errors');
+          const errs = Object.entries(data.errors || {});
+          if (errs.length) {
+            errEl.style.display = 'block';
+            errEl.textContent = 'Partial data — ' + errs.map(([k, v]) => `${k}: ${v}`).join(' · ');
+          } else errEl.style.display = 'none';
+
+          renderAnalyticsCharts();
+
+          const evEl = $('analytics-top-events');
+          evEl.innerHTML = '';
+          (data.top_events || []).forEach((e, i) => {
+            const row = document.createElement('div');
+            row.className = 'analytics-row';
+            row.innerHTML = `<div class="analytics-row-name">${i + 1}. ${escHtml(e.name)}</div>
+              <div class="analytics-row-val">${e.ratings} ratings${e.avg_rating != null ? ' · ★ ' + e.avg_rating : ''}</div>`;
+            evEl.appendChild(row);
+          });
+          if (!data.top_events?.length) evEl.innerHTML = '<div class="admin-loading" style="padding:8px 0">No ratings yet</div>';
 
           const recentEl = $('analytics-recent-users');
           recentEl.innerHTML = '';

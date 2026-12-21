@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /auth.html
+Disallow: /admin.html
+Disallow: /admin/
 
 Sitemap: https://mmabridge.com/sitemap.xml
