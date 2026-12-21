@@ -21,7 +21,6 @@
     { label:'P4P Rankings',  icon:_I.rank,  href:'pfp.html',         desc:'Pound-for-pound fighter rankings' },
     { label:'Reviews',       icon:_I.star,  href:'reviews.html',     desc:'Rate & review completed events' },
     { label:'Leaderboard',   icon:_I.chart, href:'leaderboard.html', desc:'Community pick accuracy rankings' },
-    { label:'Lucas Bot',     icon:_I.bolt,  href:'lucas.html',       desc:'AI fight predictor & analysis' },
     { label:'About',         icon:_I.info,  href:'about.html',       desc:'About MMA Bridge' },
     { label:'Sign In',       icon:_I.user,  href:'auth.html',        desc:'Log in or create an account' },
   ];

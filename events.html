@@ -850,7 +850,7 @@
     .ov-stat-label { font-family:'Inter',sans-serif;font-size:.6rem;color:rgba(255,255,255,.3); }
     .ov-stat-val   { font-family:'Montserrat',sans-serif;font-weight:700;font-size:.65rem;color:rgba(255,255,255,.65); }
 
-    /* ── LUCAS PREDICTION BAR ── */
+
     .lp-bar {
       margin: 0 0 0; padding: 8px 16px 10px;
       background: rgba(242, 96, 15,0.03);
@@ -1241,7 +1241,6 @@
         <li><a href="events.html" class="active">Upcoming Events</a></li>
         <li><a href="pfp.html">Rankings</a></li>
         <li><a href="reviews.html">Review</a></li>
-        <li><a href="lucas.html">Lucas Bot</a></li>
         <li><a href="leaderboard.html">Leaderboard</a></li><li><a href="about.html">About</a></li><li>
 </li>
       </ul>
@@ -1266,7 +1265,6 @@
       <a href="events.html" class="active">Upcoming Events</a>
       <a href="pfp.html">Rankings</a>
       <a href="reviews.html">Review</a>
-      <a href="lucas.html">Lucas Bot</a>
       <a href="leaderboard.html">Leaderboard</a>
       
       <a href="about.html">About</a>
@@ -2083,7 +2081,6 @@
 
       /* Fight card — load predictions alongside */
       buildFightCard(ev,isPPV,accent);
-      loadPredictions(ev);
       /* Stagger fight rows */
       if (window.MicroStaggerFights) {
         setTimeout(function() { MicroStaggerFights(document.getElementById('ovFightCol')); }, 40);
@@ -2158,36 +2155,6 @@
     function fightId(eventId,a,b){
       const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
       return `${eventId}__${norm(a)}__${norm(b)}`;
-    }
-
-    async function loadPredictions(ev){
-      if(ev.status!=='upcoming') return;
-      try{
-        const sb=window._sb; if(!sb) return;
-        const {data}=await sb.from('predictions').select('*').eq('event_id',ev.id);
-        if(!data||!data.length) return;
-        const map={};
-        data.forEach(p=>{ map[p.fight_id]=p; });
-        document.querySelectorAll('#ovFightCol .ov-fight[data-fight-id]').forEach(row=>{
-          const pred=map[row.dataset.fightId];
-          if(!pred) return;
-          const conf=Math.min(95,Math.max(51,parseInt(pred.confidence)||70));
-          const bar=document.createElement('div');
-          bar.className='lp-bar';
-          bar.innerHTML=`
-            <div class="lp-bar-top">
-              <span class="lp-bot-tag">Lucas's Pick</span>
-              <span class="lp-pick-name">${esc(pred.pick)}</span>
-              <span class="lp-conf-pill">${conf}% confidence</span>
-            </div>
-            <div class="lp-conf-track">
-              <div class="lp-conf-fill" style="width:${conf}%"></div>
-            </div>
-            ${pred.reasoning?`<div class="lp-reasoning">${esc(pred.reasoning)}</div>`:''}
-          `;
-          row.insertAdjacentElement('afterend',bar);
-        });
-      }catch(e){}
     }
 
     /* ── FIGHT CARD ── */
@@ -2885,8 +2852,6 @@
   <script src="fight-position-tags.js?v=1.0"></script>
   <script src="poster-accent.js?v=1.0"></script>
   <script src="live.js?v=1.0"></script>
-  <script src="chat.js?v=2.5"></script>
-<script src="lucas-moments.js?v=1.3"></script>
   <script src="ux.js?v=1.0"></script>
   <script src="premium.js?v=3.10"></script>
   <script src="widget.js"></script>
@@ -3000,26 +2965,6 @@
 
 <!-- PWA Install Banner -->
 
-<div class="lnx-wrap" id="lucasNudge">
-  <div class="lnx-card" id="lucasNudgeCard">
-    <div class="lnx-eyebrow">Ask Lucas</div>
-    <span class="lnx-text">Confused about a fight or who to pick? I got you.</span>
-    <button class="lnx-close" id="lucasNudgeClose" aria-label="Dismiss">✕</button>
-  </div>
-</div>
-<script>
-(function(){
-  var wrap=document.getElementById('lucasNudge'),card=document.getElementById('lucasNudgeCard'),closeBtn=document.getElementById('lucasNudgeClose');
-  if(!wrap||localStorage.getItem('lnx_dismissed'))return;
-  wrap.classList.add('lnx-visible');
-  card.addEventListener('click',function(e){if(e.target===closeBtn||closeBtn.contains(e.target))return;window.toggleChat&&window.toggleChat();});
-  closeBtn.addEventListener('click',function(e){e.stopPropagation();wrap.classList.remove('lnx-visible');setTimeout(function(){wrap.style.display='none';},400);localStorage.setItem('lnx_dismissed','1');});
-  var isDragging=false,startX,startY,startRight,startBottom;
-  card.addEventListener('pointerdown',function(e){if(e.target===closeBtn||closeBtn.contains(e.target))return;isDragging=true;startX=e.clientX;startY=e.clientY;var rect=wrap.getBoundingClientRect();startRight=window.innerWidth-rect.right;startBottom=window.innerHeight-rect.bottom;wrap.classList.add('lnx-dragging');card.setPointerCapture(e.pointerId);});
-  card.addEventListener('pointermove',function(e){if(!isDragging)return;var dx=e.clientX-startX,dy=e.clientY-startY;wrap.style.right=Math.max(0,startRight-dx)+'px';wrap.style.bottom=Math.max(0,startBottom-dy)+'px';wrap.style.left='auto';wrap.style.top='auto';});
-  card.addEventListener('pointerup',function(){isDragging=false;wrap.classList.remove('lnx-dragging');});
-})();
-</script>
 
 
   <script src="social-follow.js?v=1.0"></script>

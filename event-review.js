@@ -920,6 +920,7 @@ function renderPage(ev, community, extra = {}) {
 
           <button class="er-submit" id="erSubmit" disabled>Submit Review</button>
           <div class="er-toast" id="erToast"></div>
+          <div class="er-card er-share-card" id="erShareCard" style="display:none"></div>
           <div class="er-error-msg" id="erErr" style="display:none"></div>
 
           ${myPicksHtml}
@@ -1024,6 +1025,99 @@ function renderPage(ev, community, extra = {}) {
     }
   }
 
+
+  // ── Rate-this-card share card (canvas from real site data) ──
+  const shareEl = root.querySelector('#erShareCard');
+  function shareUrl() {
+    return `https://mmabridge.com/event-review.html?id=${encodeURIComponent(eventId)}&utm_source=share_card&utm_medium=social&utm_campaign=rate_this_card`;
+  }
+  function wrapText(ctx, text, x, y, maxW, lh, maxLines) {
+    const words = String(text || '').split(/\s+/).filter(Boolean);
+    let line = '', lines = 0;
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxW && line) {
+        ctx.fillText(line, x, y); y += lh; lines++; line = w;
+        if (lines >= maxLines) return y;
+      } else line = test;
+    }
+    if (line && lines < maxLines) { ctx.fillText(line, x, y); y += lh; }
+    return y;
+  }
+  async function buildShareImage(rating, reviewText) {
+    const W = 1080, H = 1350;
+    const c = document.createElement('canvas'); c.width = W; c.height = H;
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#0d0f15'; ctx.fillRect(0, 0, W, H);
+    let drewPoster = false;
+    if (poster) {
+      try {
+        const img = new Image(); img.crossOrigin = 'anonymous';
+        await new Promise((res, rej) => { img.onload = res; img.onerror = rej; img.src = poster; });
+        const scale = Math.max(W / img.width, 760 / img.height);
+        const w = img.width * scale, h = img.height * scale;
+        ctx.drawImage(img, (W - w) / 2, 0, w, h);
+        drewPoster = true;
+      } catch (e) { /* poster CDN may block CORS: fall through to plain card */ }
+    }
+    const grad = ctx.createLinearGradient(0, drewPoster ? 420 : 0, 0, H);
+    grad.addColorStop(0, 'rgba(13,15,21,0)'); grad.addColorStop(0.55, 'rgba(13,15,21,0.92)'); grad.addColorStop(1, '#0d0f15');
+    ctx.fillStyle = grad; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(240,180,41,0.55)'; ctx.lineWidth = 6; ctx.strokeRect(24, 24, W - 48, H - 48);
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#f0b429'; ctx.font = '800 40px Montserrat, Arial, sans-serif';
+    ctx.fillText('MMA BRIDGE', W / 2, 96);
+    ctx.fillStyle = '#ffffff'; ctx.font = '800 64px Montserrat, Arial, sans-serif';
+    let y = wrapText(ctx, name, W / 2, drewPoster ? 830 : 320, W - 160, 74, 3);
+    ctx.fillStyle = '#f0b429'; ctx.font = '90px Arial, sans-serif';
+    let stars = '';
+    for (let n = 1; n <= 5; n++) stars += rating >= n ? '★' : (rating >= n - 0.5 ? '⯨' : '☆');
+    ctx.fillText(stars, W / 2, y + 90);
+    ctx.fillStyle = '#ffffff'; ctx.font = '800 54px Montserrat, Arial, sans-serif';
+    ctx.fillText(`I rated it ${rating}/5`, W / 2, y + 170);
+    if (reviewText) {
+      ctx.fillStyle = 'rgba(255,255,255,0.78)'; ctx.font = 'italic 36px Inter, Arial, sans-serif';
+      wrapText(ctx, '"' + reviewText.slice(0, 180) + '"', W / 2, y + 240, W - 200, 46, 3);
+    }
+    ctx.fillStyle = '#f0b429'; ctx.font = '700 36px Inter, Arial, sans-serif';
+    ctx.fillText('Rate every card at mmabridge.com', W / 2, H - 70);
+    return new Promise(res => c.toBlob(res, 'image/png'));
+  }
+  function showShareCard(rating, reviewText) {
+    if (!shareEl || !rating) return;
+    const url = shareUrl();
+    const text = `Just rated ${name} ${rating}/5 on MMA Bridge. Rate it yourself:`;
+    shareEl.innerHTML = `
+      <div class="er-share-title">Share your rating</div>
+      <div class="er-share-stars">${'★'.repeat(Math.floor(rating))}${rating % 1 ? '½' : ''} <span>${rating}/5</span></div>
+      <div class="er-share-btns">
+        <button class="er-share-btn" id="erShareImg" type="button">Share image</button>
+        <button class="er-share-btn" id="erShareDl" type="button">Download card</button>
+        <a class="er-share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}">Post on X</a>
+        <button class="er-share-btn" id="erShareCopy" type="button">Copy link</button>
+      </div>
+      <div class="er-share-hint">For Instagram: download the card, then post it from the app.</div>`;
+    shareEl.style.display = 'block';
+    const fileName = `mma-bridge-${eventId}-rating.png`;
+    shareEl.querySelector('#erShareDl').addEventListener('click', async () => {
+      const blob = await buildShareImage(rating, reviewText); if (!blob) return;
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fileName; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    });
+    shareEl.querySelector('#erShareImg').addEventListener('click', async () => {
+      const blob = await buildShareImage(rating, reviewText); if (!blob) return;
+      const file = new File([blob], fileName, { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], text, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+      }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fileName; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    });
+    shareEl.querySelector('#erShareCopy').addEventListener('click', async (e) => {
+      try { await navigator.clipboard.writeText(url); e.target.textContent = 'Copied!'; } catch (err) {}
+    });
+  }
+
   // ── Pre-fill from localStorage cache ─────────
   let savedData = getStoredRating(eventId);
   if (savedData) {
@@ -1032,6 +1126,7 @@ function renderPage(ev, community, extra = {}) {
     numEl.textContent = `${selected}`;
     if (savedData.review_text) textarea.value = savedData.review_text;
     lockForm();
+    showShareCard(selected, savedData.review_text || '');
   }
 
   // Fetch authoritative data from Supabase
@@ -1045,6 +1140,7 @@ function renderPage(ev, community, extra = {}) {
       numEl.textContent = `${selected}`;
       textarea.value = data.review_text || '';
       lockForm();
+      showShareCard(selected, data.review_text || '');
     });
   }
 
@@ -1074,10 +1170,11 @@ function renderPage(ev, community, extra = {}) {
       savedData = { rating_id: ratingId, hype_rating: selected, review_text: reviewText };
       saveStoredRating(eventId, savedData);
       const tweetText = encodeURIComponent(`Just rated ${name} ${selected}/5 on MMA Bridge!`);
-      const tweetUrl  = encodeURIComponent(location.href);
+      const tweetUrl  = encodeURIComponent(shareUrl());
       toast.innerHTML = `Review saved! <a class="er-share-x icon-arrow" href="https://twitter.com/intent/tweet?text=${tweetText}&url=${tweetUrl}" target="_blank" rel="noopener">Share on X</a>`;
       toast.classList.add('show');
       lockForm();
+      showShareCard(selected, reviewText);
       refreshCommunity();
     } catch (err) {
       debugLog('Submit error:', err);

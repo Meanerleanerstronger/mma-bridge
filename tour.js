@@ -204,15 +204,13 @@
         text: 'Community leaderboard — everyone ranked by pick accuracy. Create a private group with friends for a season-long league.',
         dur: 4000, scroll: false,
         onEnter: scrollTop,
-        nav: 'lucas.html', navStep: 13,
-        navMsg: "Last stop — meet Lucas...",
       },
-      /* 13 — lucas: final */
+      /* 13 — final */
       {
-        page: 'lucas',
+        page: 'leaderboard',
         sel: null,
         cursorSel: null,
-        text: "That's the whole site. Make an account, it's free — your picks, your rank, your group. I'll be right here if you need anything.",
+        text: "That's the whole site. Make an account, it's free — your picks, your rank, your group. See you on fight night.",
         dur: 0, scroll: false,
         onEnter: scrollTop,
         final: true,
@@ -408,8 +406,8 @@
     if (document.getElementById('trOffer') || running) return;
     const wrap = make('div', { id: 'trOffer' });
     wrap.innerHTML = `
-      <div id="trOfferAv">L</div>
-      <p id="trOfferMsg">Hey, I'm Lucas. Want me to show you around?</p>
+      <div id="trOfferAv">M</div>
+      <p id="trOfferMsg">Hey, welcome to MMA Bridge. Want a quick tour?</p>
       <div id="trOfferBtns">
         <button id="trNo">No, I'm good</button>
         <button id="trYes" class="icon-arrow">Yes, show me</button>
@@ -475,7 +473,7 @@
 
     elBubble = make('div', { id: 'trBubble' });
     elBubble.innerHTML = `
-      <div id="trBubbleHead"><div id="trBubbleAv">L</div><span id="trBubbleLbl">Lucas</span></div>
+      <div id="trBubbleHead"><div id="trBubbleAv">M</div><span id="trBubbleLbl">MMA Bridge</span></div>
       <div id="trBubbleText"></div>`;
     elBubbleText = elBubble.querySelector('#trBubbleText');
 
@@ -558,8 +556,8 @@
 
     elBubble.classList.add('tr-bubble-in');
     elBubble.innerHTML = `
-      <div id="trBubbleHead"><div id="trBubbleAv">L</div><span id="trBubbleLbl">Lucas</span></div>
-      <div id="trBubbleText" style="margin-bottom:18px;">That's the whole site. Make an account, it's free — your picks, your rank, your group. I'll be right here if you need anything.</div>
+      <div id="trBubbleHead"><div id="trBubbleAv">M</div><span id="trBubbleLbl">MMA Bridge</span></div>
+      <div id="trBubbleText" style="margin-bottom:18px;">That's the whole site. Make an account, it's free — your picks, your rank, your group. See you on fight night.</div>
       <div id="trFinalBtns">
         <a href="auth.html" id="trCreateBtn" class="icon-arrow">Create Account</a>
         <button id="trExpBtn" onclick="window._tourEnd()">Keep Exploring</button>

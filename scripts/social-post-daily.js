@@ -75,8 +75,6 @@ function withSourceLine(body, sourceLine) {
 
 // Several UI widgets are position:fixed (pinned to the viewport, not the
 // document) — the "Live on MMA Bridge" activity widget (#lw-widget/#lw-tab
-// from widget.js) and the Lucas chat launcher (#lw-btn/#lw-window from
-// chat.js). Puppeteer's element screenshot auto-scrolls the page to bring
 // the target into view first, and a fixed widget stays put through that
 // scroll — so depending on where the target ends up, a fixed widget can
 // land right on top of it and bleed into the capture. Hiding them is more
@@ -371,3 +369,4 @@ main().catch(e => {
   console.error('social-post-daily failed:', e.message);
   process.exit(1);
 });
+

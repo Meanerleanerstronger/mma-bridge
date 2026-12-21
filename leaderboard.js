@@ -872,22 +872,6 @@
     const wrap = document.getElementById('lbGlobalWrap');
     if (wrap) wrap.insertAdjacentElement('beforebegin', tierEl);
 
-    // ── Rank-position moment — rare Lucas popup, not a persistent banner ──
-    const myPos = allUsers.findIndex(u => u.user_id === myId);
-    if (judged > 0 && allUsers.length > 2) {
-      window.LucasMoments?.maybeStretchRun(myPos);
-    }
-
-    // ── Tie-explainer moment — I'm level with whoever's directly above
-    // or below me (same tier + points), late in the season ──
-    if (myPos >= 0) {
-      const me    = allUsers[myPos];
-      const above = allUsers[myPos - 1];
-      const below = allUsers[myPos + 1];
-      const tied = (above && above.tierRank === me.tierRank && above.points === me.points)
-                || (below && below.tierRank === me.tierRank && below.points === me.points);
-      if (tied) window.LucasMoments?.maybeTieExplainer();
-    }
   }
 
   renderGroupStatus();
@@ -1127,35 +1111,6 @@
       </div>`;
   }
 
-  // ── Lucas weekly recap — one AI blurb per group per finished event,
-  // cached client-side so it's not regenerated on every page load. ──
-  async function loadLucasRecap(groupUsers) {
-    const completed = allEventsRaw
-      .filter(e => e.status === 'completed' && e.isoDate)
-      .sort((a, b) => new Date(b.isoDate) - new Date(a.isoDate));
-    if (!completed.length || !groupUsers.length) return null;
-    const ev = completed[0];
-    const cacheKey = `lucas_recap_${myGroupCode}_${ev.id}`;
-    const cached = localStorage.getItem(cacheKey);
-    if (cached) return cached;
-
-    try {
-      const res = await fetch('https://mmabridge-backend.onrender.com/api/group/weekly-recap', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          group_name: myGroupName || myGroupCode,
-          event_name: ev.name,
-          standings: groupUsers.slice(0, 5).map(u => ({ name: u.name, points: u.points, accuracy: u.pct })),
-        }),
-      });
-      if (!res.ok) return null;
-      const { recap } = await res.json();
-      if (recap) localStorage.setItem(cacheKey, recap);
-      return recap || null;
-    } catch { return null; }
-  }
-
   async function renderGroupWall(groupUsers) {
     const el = document.getElementById('lbMgWall');
     if (!el || !myGroupCode || !sb) return;
@@ -1207,7 +1162,6 @@
     }
 
     el.innerHTML = `
-      <div id="lbLucasRecap"></div>
       <div class="lb-wall-wrap">
         <div class="lb-wall-title">Group Wall</div>
         <div class="lb-wall-list"><div class="lb-wall-empty">Loading…</div></div>
@@ -1217,16 +1171,6 @@
         </div>` : ''}
       </div>`;
 
-    loadLucasRecap(groupUsers).then(recap => {
-      const mount = document.getElementById('lbLucasRecap');
-      if (mount && recap) {
-        mount.innerHTML = `
-          <div class="lb-lucas-recap">
-            <span class="lb-lucas-recap-icon">L</span>
-            <div><div class="lb-lucas-recap-label">Lucas says</div><div class="lb-lucas-recap-text">${esc(recap)}</div></div>
-          </div>`;
-      }
-    });
 
     const comments = await loadWallComments();
     renderComments(comments);
@@ -1522,7 +1466,6 @@
         closeModal('modalCreate');
         if (nameEl) nameEl.value = '';
         renderGroupStatus();
-        window.LucasMoments?.groupWelcome(name);
       } catch {
         if (errEl) errEl.textContent = 'Something went wrong — please try again.';
       } finally { if (btn) { btn.textContent = 'Create Group'; btn.disabled = false; } }
@@ -1558,7 +1501,6 @@
         closeModal('modalJoin');
         if (codeEl) codeEl.value = '';
         renderGroupStatus();
-        window.LucasMoments?.groupWelcome(groupName || 'the group');
       } catch (err) {
         if (errEl) errEl.textContent = 'Could not join group. Check the code and try again.';
       } finally { if (btn) { btn.textContent = 'Join Group'; btn.disabled = false; } }

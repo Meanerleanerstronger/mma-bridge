@@ -87,7 +87,6 @@ so it always matches exactly what's in the screenshot.
    far less space than forcing it into a 4:5 portrait frame.
 1. **Floating widgets bleed into screenshots.** `#lw-widget`/`#lw-tab`
    (the "Live on MMA Bridge" activity widget) and `#lw-btn`/`#lw-window`
-   (Lucas chat launcher) are `position:fixed`. Puppeteer's element
    screenshot auto-scrolls to bring the target into view, and a fixed
    widget stays pinned through that scroll — it can land right on top
    of the capture depending on where the target ends up. Always call
@@ -232,3 +231,4 @@ type above was built by first reading the actual rendered HTML/CSS,
 then verified by actually looking at the generated image before
 shipping — every single "obviously fine" first attempt this session
 needed at least one visual fix once actually screenshotted.
+
