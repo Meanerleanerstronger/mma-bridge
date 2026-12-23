@@ -1050,7 +1050,7 @@
     "ranking": "#12",
     "ranking_change": 0,
     "record": {
-      "wins": 27,
+      "wins": 28,
       "losses": 9,
       "draws": 0
     },
@@ -6778,7 +6778,7 @@
     "ranking": "#2",
     "ranking_change": 2,
     "record": {
-      "wins": 23,
+      "wins": 24,
       "losses": 7,
       "draws": 0
     },
@@ -11519,7 +11519,7 @@
     "ranking": "#6",
     "record": {
       "wins": 15,
-      "losses": 2,
+      "losses": 3,
       "draws": 0
     },
     "height": "5'5\"",
@@ -14788,7 +14788,7 @@
     "name": "Michal Oleksiejczuk",
     "record": {
       "wins": 22,
-      "losses": 9,
+      "losses": 10,
       "draws": 0
     },
     "last5": [
@@ -17774,7 +17774,7 @@
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2026-05/PEREZ_ALEX_L_05-30.png",
     "record": {
       "wins": 26,
-      "losses": 10,
+      "losses": 11,
       "draws": 0
     },
     "last5": [
@@ -19649,8 +19649,8 @@
     "name": "Marc-Andre Barriault",
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-05/BARRIAULT_MARC-ANDRE_L_05-10.png",
     "record": {
-      "wins": 17,
-      "losses": 9,
+      "wins": 18,
+      "losses": 11,
       "draws": 0
     },
     "last5": [
@@ -42898,7 +42898,7 @@
     "id": "chidi-njokuani",
     "name": "Chidi Njokuani",
     "record": {
-      "wins": 25,
+      "wins": 26,
       "losses": 12,
       "draws": 0
     },
@@ -43534,9 +43534,9 @@
     "id": "john-garza",
     "name": "John Garza",
     "record": {
-      "wins": 24,
-      "losses": 4,
-      "draws": 1
+      "wins": 6,
+      "losses": 2,
+      "draws": 0
     },
     "last5": [
       {
@@ -43763,8 +43763,8 @@
     "id": "neil-magny",
     "name": "Neil Magny",
     "record": {
-      "wins": 31,
-      "losses": 14,
+      "wins": 32,
+      "losses": 15,
       "draws": 0
     },
     "last5": [
@@ -44324,8 +44324,8 @@
     "img": "https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2025-12/NZECHUKWU_KENNEDY_L_12-13.png",
     "record": {
       "wins": 14,
-      "losses": 6,
-      "draws": 0
+      "losses": 7,
+      "draws": 1
     },
     "last5": [
       {
@@ -47923,7 +47923,7 @@
     "weightClass": "Featherweight",
     "ranking": "#5",
     "record": {
-      "wins": 20,
+      "wins": 21,
       "losses": 5,
       "draws": 0
     },
@@ -54733,7 +54733,7 @@
     "id": "roberto-soldi",
     "name": "Roberto Soldić",
     "record": {
-      "wins": 21,
+      "wins": 22,
       "losses": 4,
       "draws": 0
     },
@@ -55549,9 +55549,9 @@
     "id": "tina-black",
     "name": "Tina Black",
     "record": {
-      "wins": 26,
+      "wins": 17,
       "losses": 4,
-      "draws": 1
+      "draws": 0
     },
     "last5": [
       {
@@ -58862,8 +58862,8 @@
     "id": "trent-miller",
     "name": "Trent Miller",
     "record": {
-      "wins": 39,
-      "losses": 20,
+      "wins": 1,
+      "losses": 1,
       "draws": 0
     },
     "last5": [
@@ -58965,7 +58965,7 @@
     "id": "smilla-sundell",
     "name": "Smilla Sundell",
     "record": {
-      "wins": 3,
+      "wins": 1,
       "losses": 0,
       "draws": 0
     },
@@ -59456,8 +59456,8 @@
     "id": "cezary-oleksiejczuk",
     "name": "Cezary Oleksiejczuk",
     "record": {
-      "wins": 22,
-      "losses": 9,
+      "wins": 17,
+      "losses": 3,
       "draws": 0
     },
     "last5": [
@@ -59762,8 +59762,8 @@
     },
     "statsSyncedAt": "2026-12-14T00:35:55.291Z",
     "record": {
-      "wins": 15,
-      "losses": 9,
+      "wins": 14,
+      "losses": 8,
       "draws": 0
     },
     "last5": [
@@ -59854,8 +59854,8 @@
     "id": "damian-piwowarczyk",
     "name": "Damian Piwowarczyk",
     "record": {
-      "wins": 12,
-      "losses": 4,
+      "wins": 1,
+      "losses": 0,
       "draws": 0
     },
     "last5": [
@@ -59982,7 +59982,12 @@
       "tdDef": "66%",
       "subAvg": "0.0"
     },
-    "statsSyncedAt": "2026-12-18T15:38:28.239Z"
+    "statsSyncedAt": "2026-12-18T15:38:28.239Z",
+    "record": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0
+    }
   },
   {
     "id": "jessica-andrade",
@@ -60085,6 +60090,7 @@
         "round": 1,
         "time": "3:13"
       }
-    ]
+    ],
+    "nickname": "Bate Estaca"
   }
 ]
