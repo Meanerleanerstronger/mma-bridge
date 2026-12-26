@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Diary — MMA Bridge</title><link rel="icon" href="images/mma-bridge-logo.png"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Montserrat:wght@700;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;background:#060608;color:#fff;font-family:Inter,sans-serif}nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:3px solid #f2600f}nav img{height:52px}nav a{color:#fff;text-decoration:none;font-family:Montserrat;font-weight:800;margin-left:22px;text-transform:uppercase;font-size:13px}nav a.on{color:#f2600f}.hero{text-align:center;padding:54px 20px 20px}.hero h1{font-family:'Barlow Condensed';font-style:italic;font-size:clamp(52px,9vw,104px);line-height:.9;margin:0;text-transform:uppercase}.hero h1 span{color:#f2600f}.stats{max-width:900px;margin:20px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 20px}.stat{background:#0e0e12;border:1px solid #26262e;border-radius:14px;padding:22px;text-align:center}.stat b{font-family:'Barlow Condensed';font-style:italic;font-size:48px;color:#f2600f;display:block}.stat span{font-family:Montserrat;font-weight:800;text-transform:uppercase;font-size:11px;color:#999}.list{max-width:900px;margin:auto;padding:20px}.entry{display:flex;justify-content:space-between;gap:16px;background:#0e0e12;border:1px solid #26262e;border-left:5px solid #f2600f;border-radius:12px;padding:18px;margin-bottom:12px}.entry h2{font-family:Montserrat;font-weight:900;text-transform:uppercase;margin:0 0 6px}.entry p{color:#bbb;margin:0}.stars{color:#f5b301;font-size:22px;white-space:nowrap}.empty{text-align:center;color:#999;padding:50px 20px}.empty a{color:#f2600f;font-weight:800}</style></head>
+<body><nav><a href="index.html"><img src="images/mma-bridge-logo.png" alt="MMA Bridge"></a><div><a href="reviews.html">Review</a><a href="best-fights.html">Best Fights</a><a class="on" href="diary.html">Diary</a><a href="leaderboard.html">Leaderboard</a></div></nav>
+<section class="hero"><h1>Your <span>Diary</span></h1><p style="color:#aaa">Every card you watched. Rated, reviewed, logged.</p></section>
+<div class="stats"><div class="stat"><b id="count">0</b><span>Cards logged</span></div><div class="stat"><b id="avg">—</b><span>Average rating</span></div><div class="stat"><b id="fav">—</b><span>Highest rated</span></div></div>
+<main class="list" id="list"><div class="empty">Loading your diary…</div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase.js"></script>
+<script>
+(async()=>{const list=document.getElementById('list');
+try{const{data:{session}}=await window._sb.auth.getSession();
+if(!session){list.innerHTML='<div class="empty">Sign in to see your diary. <a href="auth.html">Sign in</a> then rate cards on <a href="reviews.html">Reviews</a>.</div>';return}
+const{data,error}=await window._sb.from('ratings').select('id,event_id,event_name,hype_rating,review_text,created_at').eq('user_id',session.user.id).order('created_at',{ascending:false});
+if(error)throw error;
+document.getElementById('count').textContent=data.length;
+if(data.length){document.getElementById('avg').textContent=(data.reduce((s,r)=>s+(+r.hype_rating||0),0)/data.length).toFixed(1);
+document.getElementById('fav').textContent=Math.max(...data.map(r=>+r.hype_rating||0)).toFixed(1)}
+list.innerHTML=data.length?data.map(r=>`<article class="entry"><div><h2>${r.event_name||r.event_id}</h2><p>${r.review_text||'No review written.'}</p><p style="color:#666;font-size:12px">${new Date(r.created_at).toLocaleDateString()}</p></div><div class="stars">${'★'.repeat(Math.round(r.hype_rating||0))} ${(+r.hype_rating||0).toFixed(1)}</div></article>`).join(''):'<div class="empty">No cards logged yet. <a href="reviews.html">Rate your first card</a>.</div>';
+}catch(e){list.innerHTML='<div class="empty">Diary could not load right now.</div>'}})();
+</script></body></html>

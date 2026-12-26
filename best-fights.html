@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Fights of 2026 — MMA Bridge</title><meta name="description" content="Fans rate the best fights of 2026 on MMA Bridge, Letterboxd for MMA.">
+<link rel="icon" href="images/mma-bridge-logo.png"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Montserrat:wght@700;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;background:#060608;color:#fff;font-family:Inter,sans-serif}nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:3px solid #f2600f}nav img{height:52px}nav a{color:#fff;text-decoration:none;font-family:Montserrat;font-weight:800;margin-left:22px;text-transform:uppercase;font-size:13px}nav a.on{color:#f2600f}.hero{text-align:center;padding:54px 20px 30px}.hero h1{font-family:'Barlow Condensed';font-style:italic;font-size:clamp(52px,9vw,104px);line-height:.9;margin:0;text-transform:uppercase}.hero h1 span{color:#f2600f}.hero p{color:#aaa}.grid{max-width:1180px;margin:auto;padding:20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}.card{background:#0e0e12;border:1px solid #26262e;border-top:5px solid #f2600f;border-radius:14px;padding:22px}.rank{font-family:'Barlow Condensed';font-style:italic;font-size:44px;color:#f2600f}.card h2{font-family:Montserrat;font-weight:900;text-transform:uppercase;margin:4px 0}.meta{color:#f5b301;font-family:Montserrat;font-weight:800;font-size:12px;text-transform:uppercase}.card p{color:#bbb;line-height:1.5}.stars button{background:none;border:0;font-size:30px;color:#444;cursor:pointer;padding:0 2px}.stars button.lit{color:#f5b301}.note{color:#777;font-size:12px}.cta{text-align:center;padding:40px}.cta a{background:#f2600f;color:#000;font-family:Montserrat;font-weight:900;padding:16px 28px;border-radius:10px;text-decoration:none;text-transform:uppercase}</style></head>
+<body><nav><a href="index.html"><img src="images/mma-bridge-logo.png" alt="MMA Bridge"></a><div><a href="reviews.html">Review</a><a class="on" href="best-fights.html">Best Fights</a><a href="diary.html">Diary</a><a href="leaderboard.html">Leaderboard</a></div></nav>
+<section class="hero"><h1>Best Fights<br><span>of 2026</span></h1><p>Editorial order for now. Rate every fight, fan ranking takes over as votes come in.</p></section>
+<main class="grid" id="grid"></main>
+<div class="cta"><a href="reviews.html">Review every card</a></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase.js"></script>
+<script>
+const FIGHTS=[
+["Josh Hokit vs Curtis Blaydes","UFC 327","Heavyweight war. Fans voted it fight of the year on Tapology."],
+["Joshua Van vs Tatsuro Taira","UFC 328","Taira kept taking him down, Van kept hurting him standing and stopped him in the last round."],
+["Justin Gaethje vs Ilia Topuria","UFC Freedom 250","Insane upset. Topuria dropped Gaethje with body shots, Gaethje came back and stopped him."],
+["Joshua Van vs Alexandre Pantoja","UFC 331","All time flyweight classic. Van beat Pantoja again and dropped him late."],
+["Justin Gaethje vs Paddy Pimblett","UFC 324","Pimblett survived two knockdowns and kept swinging in a war."],
+["Sean Strickland vs Khamzat Chimaev","UFC 328","Massive upset. Strickland won the belt, Chimaev had never lost before."],
+["Arman Tsarukyan vs Mauricio Ruffy","UFC 331","Ruffy stuffed the takedowns again and again, Arman knocked him out with an elbow."],
+["Diego Lopes vs Charles Oliveira","UFC 335","Lopes knocked Oliveira out in under a minute in his lightweight debut and won the BMF belt."]];
+const grid=document.getElementById('grid');
+FIGHTS.forEach((f,i)=>{const id='fight-'+i,saved=+localStorage.getItem(id)||0;
+grid.insertAdjacentHTML('beforeend',`<article class="card"><div class="rank">#${i+1}</div><div class="meta">${f[1]}</div><h2>${f[0]}</h2><p>${f[2]}</p><div class="stars" data-id="${id}">${[1,2,3,4,5].map(n=>`<button class="${n<=saved?'lit':''}" data-n="${n}" aria-label="Rate ${n} stars">★</button>`).join('')}</div><div class="note">Your rating saves on this device. Fan average appears once fight ratings table is live.</div></article>`)});
+grid.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const wrap=b.parentElement,n=+b.dataset.n;localStorage.setItem(wrap.dataset.id,n);[...wrap.children].forEach((x,i)=>x.classList.toggle('lit',i<n));
+try{const{data:{session}}=await window._sb.auth.getSession();if(session)await window._sb.from('fight_ratings').upsert({user_id:session.user.id,fight_id:wrap.dataset.id,rating:n});}catch(_){}});
+</script></body></html>
