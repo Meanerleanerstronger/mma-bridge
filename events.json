@@ -17677,7 +17677,19 @@
     "poster": "",
     "status": "upcoming",
     "start_time": null,
-    "mainCard": [],
+    "mainCard": [
+      {
+        "a": "Rafael Fiziev",
+        "b": "Esteban Ribovics",
+        "weight": "Lightweight",
+        "rounds": "5 Rds",
+        "titleFight": false,
+        "ranked": false,
+        "slot": "main",
+        "imgA": "",
+        "imgB": ""
+      }
+    ],
     "prelims": [],
     "earlyPrelims": []
   },
